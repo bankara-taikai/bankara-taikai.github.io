@@ -221,6 +221,12 @@
       }
       .empty[hidden] { display: none; }
 
+      /* ---------- URL絞り込み ---------- */
+      .dl-banner { margin-top: 38px; border-left: 6px solid var(--teal); padding-left: 12px; }
+      .dl-banner h2 { margin: 0; font-size: 17px; font-weight: 900; }
+      .dl-banner p { margin: 3px 0 0; color: var(--ink-2); font-size: 12.5px; }
+      .lead .url-actions { margin-top: 10px; }
+
       /* ---------- contact ---------- */
       .contact {
         margin-top: 44px;
@@ -351,7 +357,11 @@
     <div class="wrap">
       <div class="lead">
         <h1>Splatoon3 コミュニティ大会データベース</h1>
-        <p><span class="period num" id="periodText">2026.11.23（月 / Mon）〜 12.27（日 / Sun）</span> 開催分・全<span class="num" id="totalCount">106</span>件。タグやルールで絞り込んで、気になる大会の詳細ページへ飛べます。</p>
+        <p id="leadText"><span class="period num" id="periodText">2026.11.23（月 / Mon）〜 12.27（日 / Sun）</span> 開催分・全<span class="num" id="totalCount">106</span>件。タグやルールで絞り込んで、気になる大会の詳細ページへ飛べます。</p>
+        <div id="urlLead" hidden>
+          <p id="urlLeadText"></p>
+          <p class="url-actions"><button type="button" class="clear-btn" id="urlClearBtn">絞り込みを解除して全件表示</button></p>
+        </div>
       </div>
 
       <div class="controls" role="search">
@@ -498,19 +508,21 @@
         {date:"2026-12-18",time:"21:00",name:"第12回らてっぷる杯 無制限",format:"2vs2",rule:"ガチエリア",cost:"無制限",offline:false,deadline:"2026-12-18 20:00",url:"https://ikanakama.ink/events/22865",src:"イカナカマ",tags:[],added:"2026-11-22"},
         {date:"2026-12-18",time:"21:00",name:"🌱第2回たにもとイカップル杯🌱",format:"2vs2",rule:"ガチエリア",cost:"無制限",offline:false,deadline:"2026-12-18 20:55",url:"https://ikanakama.ink/events/22714",src:"イカナカマ",tags:[],added:"2026-11-22"},
         {date:"2026-12-18",time:"22:00",name:"ワイパー優遇杯コスト11000",format:"4vs4",rule:"ガチエリア",cost:"コスト11000以下",offline:false,deadline:"2026-12-18 22:00",url:"https://ikanakama.ink/events/22934",src:"イカナカマ",tags:["コスト制","ブキ制限"],added:"2026-11-26"},
-        {date:"2026-12-18",time:"22:00",name:"#22 れんれん杯 コスト10600",format:"4vs4",rule:"ガチエリア",cost:"コスト10600以下",offline:false,deadline:"",url:"https://ikanakama.ink/events/22948",src:"イカナカマ",tags:["コスト制", "XP帯指定"],added:"2026-11-29"}{date:"2026-12-19",time:"21:00",name:"EMBLEMS-HOPES- #4",format:"4vs4",rule:"ナワバリ／ガチエリア／ガチヤグラ／ガチホコ／ガチアサリ",cost:"コスト10500以下",offline:false,deadline:"2026-12-19 20:30",url:"https://ikanakama.ink/events/22868",src:"イカナカマ",tags:["コスト制"],added:"2026-11-22"},
+        {date:"2026-12-18",time:"22:00",name:"#22 れんれん杯 コスト10600",format:"4vs4",rule:"ガチエリア",cost:"コスト10600以下",offline:false,deadline:"",url:"https://ikanakama.ink/events/22948",src:"イカナカマ",tags:["コスト制","XP帯指定"],added:"2026-11-29"},
+        {date:"2026-12-19",time:"13:00",name:"第一回よつまる杯",format:"2vs2",rule:"ガチヤグラ",cost:"無制限",offline:false,deadline:"2026-12-19 00:00",url:"https://ikanakama.ink/events/22952",src:"イカナカマ",tags:[],added:"2026-11-29"},
+        {date:"2026-12-19",time:"19:00",name:"ナワバリフェスSPECIAL#2",format:"4vs4",rule:"ナワバリ",cost:"無制限",offline:false,deadline:"2026-12-18 18:30",url:"https://ikanakama.ink/events/22958",src:"イカナカマ",tags:["ナワバリ"],added:"2026-11-29"},
+        {date:"2026-12-19",time:"21:00",name:"EMBLEMS-HOPES- #4",format:"4vs4",rule:"ナワバリ／ガチエリア／ガチヤグラ／ガチホコ／ガチアサリ",cost:"コスト10500以下",offline:false,deadline:"2026-12-19 20:30",url:"https://ikanakama.ink/events/22868",src:"イカナカマ",tags:["コスト制"],added:"2026-11-22"},
         {date:"2026-12-19",time:"21:00",name:"Queens cup",format:"4vs4",rule:"ガチエリア",cost:"",offline:false,deadline:"2026-12-18 23:59",url:"https://ikanakama.ink/events/22832",src:"イカナカマ",tags:["女性限定"],added:"2026-11-22"},
         {date:"2026-12-19",time:"21:00",name:"「冥」「冥」ナモCUP",format:"4vs4",rule:"ガチエリア",cost:"",offline:false,deadline:"2026-12-18 23:45",url:"https://ikanakama.ink/events/22797",src:"イカナカマ",tags:["ブキ統一"],added:"2026-11-22"},
         {date:"2026-12-19",time:"21:00",name:"第4回 まなみ杯",format:"4vs4",rule:"",cost:"コスト10900以下",offline:false,deadline:"2026-12-19 20:30",url:"https://ikanakama.ink/events/22314",src:"イカナカマ",tags:["コスト制","XP帯指定","ブキ制限"],added:"2026-11-22"},
+        {date:"2026-12-19",time:"21:00",name:"気まぐれシェフっぷる杯♪",format:"2vs2",rule:"ガチエリア",cost:"無制限",offline:false,deadline:"2026-12-19 20:30",url:"https://ikanakama.ink/events/22960",src:"イカナカマ",tags:["ブキ制限"],added:"2026-11-29"},
         {date:"2026-12-19",time:"22:00",name:"ちゃんうめ杯vol.3",format:"",rule:"ガチエリア",cost:"コスト9100以下",offline:false,deadline:"2026-12-18 00:00",url:"https://ikanakama.ink/events/22881",src:"イカナカマ",tags:["コスト制"],added:"2026-11-22"},
         {date:"2026-12-19",time:"22:00",name:"コスト7800！さあみんなでバトル祭りだー！！",format:"3vs3",rule:"ガチヤグラ",cost:"コスト7800以下",offline:false,deadline:"2026-12-18 23:00",url:"https://ikanakama.ink/events/22862",src:"イカナカマ",tags:["コスト制"],added:"2026-11-22"},
         {date:"2026-12-19",time:"22:00",name:"第2回ニワトリ杯 7500",format:"4vs4",rule:"ガチエリア",cost:"コスト7500以下",offline:false,deadline:"2026-12-18 22:00",url:"https://ikanakama.ink/events/22748",src:"イカナカマ",tags:["コスト制"],added:"2026-11-22"},
+        {date:"2026-12-19",time:"22:00",name:"櫓王杯#1",format:"4vs4",rule:"ガチヤグラ",cost:"無制限",offline:false,deadline:"2026-12-19 21:00",url:"https://ikanakama.ink/events/22847",src:"イカナカマ",tags:["ブキ制限"],added:"2026-11-29"},
         {date:"2026-12-19",time:"22:30",name:"ヤグラ争奪大決戦 ～ヤグラ取物語～ 第二章 三色決戦",format:"4vs4",rule:"ガチヤグラ",cost:"コスト8500以下",offline:false,deadline:"2026-12-15 20:00",url:"https://x.com/roQ7BAttL2EW5Ny/status/2125166175814602994",src:"X",tags:["ブキ制限"],added:"2026-11-24"},
         {date:"2026-12-19",time:"22:00",name:"ちりこん杯",format:"3vs3",rule:"ガチヤグラ",cost:"コスト7800以下",offline:false,deadline:"2026-12-19 21:00",url:"https://x.com/choco_tima1218/status/2120859004511658347",src:"X",tags:[],added:"2026-11-24"},
-        {date:"2026-12-19",time:"13:00",name:"第一回よつまる杯",format:"2vs2",rule:"ガチヤグラ",cost:"無制限",offline:false,deadline:"2026-12-19 00:00",url:"https://ikanakama.ink/events/22952",src:"イカナカマ",tags:[],added:"2026-11-29"},
-        {date:"2026-12-19",time:"19:00",name:"ナワバリフェスSPECIAL#2",format:"4vs4",rule:"ナワバリ",cost:"無制限",offline:false,deadline:"2026-12-18 18:30",url:"https://ikanakama.ink/events/22958",src:"イカナカマ",tags:["ナワバリ"],added:"2026-11-29"},
-        {date:"2026-12-19",time:"21:00",name:"気まぐれシェフっぷる杯♪",format:"2vs2",rule:"ガチエリア",cost:"無制限",offline:false,deadline:"2026-12-19 20:30",url:"https://ikanakama.ink/events/22960",src:"イカナカマ",tags:["ブキ制限"],added:"2026-11-29"},
-        {date:"2026-12-19",time:"22:00",name:"櫓王杯#1",format:"4vs4",rule:"ガチヤグラ",cost:"無制限",offline:false,deadline:"2026-12-19 21:00",url:"https://ikanakama.ink/events/22847",src:"イカナカマ",tags:["ブキ制限"],added:"2026-11-29"}{date:"2026-12-19",time:"21:00",name:"新英雄杯 冬の陣",format:"",rule:"",cost:"無制限",offline:false,deadline:"",url:"https://www.instagram.com/reel/Df9mXUwxoTT/",src:"Instagram",tags:[],added:"2026-11-25"},
+        {date:"2026-12-19",time:"21:00",name:"新英雄杯 冬の陣",format:"",rule:"",cost:"無制限",offline:false,deadline:"",url:"https://www.instagram.com/reel/Df9mXUwxoTT/",src:"Instagram",tags:[],added:"2026-11-25"},
         {date:"2026-12-20",time:"15:45",name:"ランダム武器エリア杯",format:"4vs4",rule:"ガチエリア",cost:"",offline:false,deadline:"2026-12-20 15:30",url:"https://ikanakama.ink/events/22788",src:"イカナカマ",tags:["ブキランダム"],added:"2026-11-22"},
         {date:"2026-12-20",time:"21:00",name:"EMBLEMS #17",format:"4vs4",rule:"ナワバリ／ガチエリア／ガチヤグラ／ガチホコ／ガチアサリ",cost:"無制限",offline:false,deadline:"2026-12-20 20:30",url:"https://ikanakama.ink/events/22867",src:"イカナカマ",tags:[],added:"2026-11-22"},
         {date:"2026-12-20",time:"21:00",name:"クリスマスちあっぷる杯！！",format:"2vs2",rule:"ガチヤグラ",cost:"無制限",offline:false,deadline:"2026-12-20 20:15",url:"https://ikanakama.ink/events/22640",src:"イカナカマ",tags:["男女限定"],added:"2026-11-22"},
@@ -534,68 +546,49 @@
       var DOW_JA = ["日", "月", "火", "水", "木", "金", "土"];
       var DOW_EN = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 
-      var state = { q: "", rules: {}, tags: {}, openOnly: false, newOnly: false, date: "", showPast: false, sort: "date", range: null, origRange: null, newParam: null, origNewParam: null, fromParam: false };
+      var state = { q: "", rules: {}, tags: {}, openOnly: false, newOnly: false, date: "", showPast: false, sort: "date" };
+
+      // URLパラメータによる絞り込み（?d=単日 / ?r=期間 / ?n=登録日。旧形式 ?date=単日、?from=&to=期間にも対応）
+      function parseParamDate(s) {
+        if (!s) return null;
+        var m = /^(\d{4})(\d{2})(\d{2})$/.exec(s) || /^(\d{4})-(\d{2})-(\d{2})$/.exec(s);
+        if (!m) return null;
+        var y = parseInt(m[1], 10), mo = parseInt(m[2], 10), d = parseInt(m[3], 10);
+        var dt = new Date(y, mo - 1, d);
+        if (dt.getFullYear() !== y || dt.getMonth() !== mo - 1 || dt.getDate() !== d) return null;
+        return m[1] + "-" + m[2] + "-" + m[3];
+      }
+      function parseParamRange(s) {
+        if (!s) return null;
+        var a = null, b = null, m;
+        if ((m = /^(\d{8})-(\d{8})$/.exec(s))) { a = parseParamDate(m[1]); b = parseParamDate(m[2]); }
+        else if ((m = /^(\d{4}-\d{2}-\d{2})-(\d{4}-\d{2}-\d{2})$/.exec(s))) { a = parseParamDate(m[1]); b = parseParamDate(m[2]); }
+        else if (s.indexOf("~") !== -1) { var p = s.split("~"); a = parseParamDate(p[0]); b = parseParamDate(p[1]); }
+        if (!a || !b) return null;
+        if (a > b) { var t = a; a = b; b = t; }
+        return { from: a, to: b };
+      }
+      function parseUrlFilter() {
+        var params;
+        try { params = new URLSearchParams(window.location.search); } catch (e) { return null; }
+        var n = parseParamDate(params.get("n"));
+        if (n) return { type: "new", from: n, to: n };
+        var d = parseParamDate(params.get("d")) || parseParamDate(params.get("date"));
+        if (d) return { type: "range", from: d, to: d };
+        var r = parseParamRange(params.get("r"));
+        if (r) return { type: "range", from: r.from, to: r.to };
+        var f = parseParamDate(params.get("from")), t = parseParamDate(params.get("to"));
+        if (f && t) { if (f > t) { var tmp = f; f = t; t = tmp; } return { type: "range", from: f, to: t }; }
+        if (f || t) { var single = f || t; return { type: "range", from: single, to: single }; }
+        return null;
+      }
+      var urlFilter = parseUrlFilter();
 
       function evDateTime(ev) { return new Date(ev.date + "T" + (ev.time || "23:59") + ":00"); }
       function evDeadline(ev) {
         if (!ev.deadline) return null;
         var d = ev.deadline.length === 10 ? ev.deadline + " 23:59" : ev.deadline;
         return new Date(d.replace(" ", "T") + ":00");
-      }
-      // YYYY-MM-DD として実在する日付かどうか（2026-13-40 のような無効値は弾く）
-      function isDateStr(s) {
-        if (!/^\d{4}-\d{2}-\d{2}$/.test(s || "")) return false;
-        var d = new Date(s + "T00:00:00");
-        return !isNaN(d) && d.getFullYear() === parseInt(s.slice(0, 4), 10) &&
-               (d.getMonth() + 1) === parseInt(s.slice(5, 7), 10) && d.getDate() === parseInt(s.slice(8, 10), 10);
-      }
-      function deadlineDateStr(ev) { return ev.deadline ? ev.deadline.slice(0, 10) : ""; }
-      function inRange(dateStr, range) { return dateStr >= range.from && dateStr <= range.to; }
-      // 短縮パラメータの8桁表記 (YYYYMMDD) を YYYY-MM-DD に変換する。実在しない日付は null
-      function parseCompact(s) {
-        if (!/^\d{8}$/.test(s || "")) return null;
-        var d = s.slice(0, 4) + "-" + s.slice(4, 6) + "-" + s.slice(6, 8);
-        return isDateStr(d) ? d : null;
-      }
-      function compact(dateStr) { return dateStr.replace(/-/g, ""); }
-      // URLパラメータから絞り込み範囲を読む。短縮形 ?d=YYYYMMDD (単日) / ?r=YYYYMMDD-YYYYMMDD (範囲) が正で、
-      // 旧形式 ?date=単日 / ?from=&to=範囲 も互換として受ける。無効な値は無視する
-      function readRangeParams() {
-        var p = new URLSearchParams(window.location.search);
-        var d = parseCompact(p.get("d"));
-        if (d) return { from: d, to: d };
-        var r = p.get("r");
-        if (r) {
-          var parts = r.split("-");
-          if (parts.length === 2) {
-            var rf = parseCompact(parts[0]), rt = parseCompact(parts[1]);
-            if (rf && rt) {
-              if (rf > rt) { var sw = rf; rf = rt; rt = sw; }
-              return { from: rf, to: rt };
-            }
-          }
-        }
-        var date = p.get("date"), from = p.get("from"), to = p.get("to");
-        if (isDateStr(date)) return { from: date, to: date };
-        if (isDateStr(from) || isDateStr(to)) {
-          var f = isDateStr(from) ? from : to;
-          var t = isDateStr(to) ? to : from;
-          if (f > t) { var tmp = f; f = t; t = tmp; }
-          return { from: f, to: t };
-        }
-        return null;
-      }
-      // 新着のみパラメータ ?n=YYYYMMDD (その日に登録された大会だけ) を読む。無効な値は無視する
-      function readNewParam() {
-        var p = new URLSearchParams(window.location.search);
-        return parseCompact(p.get("n"));
-      }
-      function rangeQuery(r) {
-        if (!r) return window.location.pathname;
-        return r.from === r.to ? "?d=" + compact(r.from) : "?r=" + compact(r.from) + "-" + compact(r.to);
-      }
-      function newQuery(dateStr) {
-        return dateStr ? "?n=" + compact(dateStr) : window.location.pathname;
       }
       function tagSet(ev) {
         var s = {};
@@ -672,21 +665,43 @@
       function updateScope() {
         var scope = scopeEvents();
         var periodEl = document.getElementById("periodText");
-        if (!state.range && !state.newParam) {
-          // 絞り込みビューではリード文・総件数は render() 側で結果から書き換える
-          if (scope.length) {
-            var first = scope[0].date, last = scope[0].date;
-            scope.forEach(function (ev) {
-              if (ev.date < first) first = ev.date;
-              if (ev.date > last) last = ev.date;
-            });
-            periodEl.textContent = fmtPeriodDate(first, true) + "〜 " + fmtPeriodDate(last, first.slice(0, 4) !== last.slice(0, 4));
-          } else {
-            periodEl.textContent = "表示対象の大会なし";
-          }
-          document.getElementById("totalCount").textContent = scope.length;
+        if (scope.length) {
+          var first = scope[0].date, last = scope[0].date;
+          scope.forEach(function (ev) {
+            if (ev.date < first) first = ev.date;
+            if (ev.date > last) last = ev.date;
+          });
+          periodEl.textContent = fmtPeriodDate(first, true) + "〜 " + fmtPeriodDate(last, first.slice(0, 4) !== last.slice(0, 4));
+        } else {
+          periodEl.textContent = "表示対象の大会なし";
         }
+        document.getElementById("totalCount").textContent = scope.length;
         updateChipCounts();
+      }
+
+      // URL絞り込み表示のときは、リード文を対象日・件数に差し替える
+      function updateUrlLead(mainN, dlN) {
+        var leadTextEl = document.getElementById("leadText");
+        var urlLeadEl = document.getElementById("urlLead");
+        if (!urlFilter) {
+          leadTextEl.hidden = false;
+          urlLeadEl.hidden = true;
+          return;
+        }
+        leadTextEl.hidden = true;
+        urlLeadEl.hidden = false;
+        var total = mainN + dlN;
+        var txt;
+        if (urlFilter.type === "new") {
+          txt = fmtPeriodDate(urlFilter.from, true) + " に登録された大会を表示しています。全" + total + "件です。";
+        } else {
+          var rangeLabel = urlFilter.from === urlFilter.to
+            ? fmtPeriodDate(urlFilter.from, true)
+            : fmtPeriodDate(urlFilter.from, true) + "〜 " + fmtPeriodDate(urlFilter.to, urlFilter.from.slice(0, 4) !== urlFilter.to.slice(0, 4));
+          txt = rangeLabel + " の期間に、開催日または締切日がある大会を表示しています。全" + total + "件です。";
+          if (dlN > 0) txt += "（うち締切のみ該当 " + dlN + "件は、ページ下部に分けて表示しています）";
+        }
+        document.getElementById("urlLeadText").textContent = txt;
       }
 
       function buildChips() {
@@ -753,18 +768,22 @@
         vc.appendChild(pb);
       }
 
-      function matches(ev, now) {
-        if (state.newParam) {
-          // 新着ビュー：登録日 (added) がパラメータの日付と一致する大会だけを出す（過去分も表示する）
-          if (ev.added !== state.newParam) return false;
-        } else if (state.range) {
-          // 絞り込みビュー：開催日が範囲内 OR 締切日が範囲内の大会を出す（日付リンク先では過去分も表示する）
-          var heldIn = inRange(ev.date, state.range);
-          var dlD = deadlineDateStr(ev);
-          if (!heldIn && !(dlD && inRange(dlD, state.range))) return false;
-        } else {
-          if (!state.showPast && isPast(ev)) return false;
+      // URL絞り込みでの該当種別： "main"=開催日が期間内（または登録日一致）、"deadline"=締切日のみ期間内、null=対象外
+      function urlMatchKind(ev) {
+        if (!urlFilter) return "main";
+        if (urlFilter.type === "new") return ev.added === urlFilter.from ? "main" : null;
+        if (ev.date >= urlFilter.from && ev.date <= urlFilter.to) return "main";
+        if (ev.deadline) {
+          var dlDate = ev.deadline.slice(0, 10);
+          if (dlDate >= urlFilter.from && dlDate <= urlFilter.to) return "deadline";
         }
+        return null;
+      }
+
+      function matches(ev, now) {
+        if (urlMatchKind(ev) === null) return false;
+        // URLで対象期間を明示された場合は、終了分も含めて表示する
+        if (!urlFilter && !state.showPast && isPast(ev)) return false;
         if (state.q && ev.name.toLowerCase().indexOf(state.q.toLowerCase()) === -1) return false;
         var rs = Object.keys(state.rules).filter(function (k) { return state.rules[k]; });
         if (rs.length && !rs.some(function (r) { return ruleHas(ev, r); })) return false;
@@ -777,8 +796,8 @@
           var dl = evDeadline(ev);
           if (dl && dl < now) return false;
         }
-        if (state.newOnly && !state.newParam && !isNew(ev)) return false;
-        if (!state.range && !state.newParam && state.date && ev.date !== state.date) return false;
+        if (state.newOnly && !isNew(ev)) return false;
+        if (state.date && ev.date !== state.date) return false;
         return true;
       }
 
@@ -786,9 +805,13 @@
         var now = new Date();
         updateScope();
         var list = EVENTS.filter(function (ev) { return matches(ev, now); });
-        if (!state.range && !state.newParam) {
+        var mainList = [], dlOnlyList = [];
+        list.forEach(function (ev) {
+          if (urlMatchKind(ev) === "deadline") dlOnlyList.push(ev); else mainList.push(ev);
+        });
+        function sortList(arr) {
           if (state.sort === "deadline") {
-            list.sort(function (a, b) {
+            arr.sort(function (a, b) {
               var da = evDeadline(a), db = evDeadline(b);
               if (da && db) return da - db;
               if (da) return -1;
@@ -796,22 +819,25 @@
               return evDateTime(a) - evDateTime(b);
             });
           } else {
-            list.sort(function (a, b) { return evDateTime(a) - evDateTime(b); });
+            arr.sort(function (a, b) { return evDateTime(a) - evDateTime(b); });
           }
         }
+        sortList(mainList);
+        sortList(dlOnlyList);
+        list = mainList;
 
-        if (state.newParam) list.sort(function (a, b) { return evDateTime(a) - evDateTime(b); });
-        document.getElementById("hitCount").textContent = list.length;
+        document.getElementById("hitCount").textContent = mainList.length + dlOnlyList.length;
+        updateUrlLead(mainList.length, dlOnlyList.length);
         var active = state.q || Object.keys(state.rules).some(function (k) { return state.rules[k]; }) ||
-                     Object.keys(state.tags).some(function (k) { return state.tags[k]; }) || state.openOnly || state.newOnly || state.date || state.showPast || state.range || state.newParam;
+                     Object.keys(state.tags).some(function (k) { return state.tags[k]; }) || state.openOnly || state.newOnly || state.date || state.showPast || !!urlFilter;
         document.getElementById("clearBtn").hidden = !active;
         var selN = Object.keys(state.rules).filter(function (k) { return state.rules[k]; }).length +
                    Object.keys(state.tags).filter(function (k) { return state.tags[k]; }).length +
-                   (state.openOnly ? 1 : 0) + (state.newOnly ? 1 : 0) + (state.date ? 1 : 0) + (state.showPast ? 1 : 0) + (state.range ? 1 : 0) + (state.newParam ? 1 : 0);
+                   (state.openOnly ? 1 : 0) + (state.newOnly ? 1 : 0) + (state.date ? 1 : 0) + (state.showPast ? 1 : 0) + (urlFilter ? 1 : 0);
         var selEl = document.getElementById("selCount");
         selEl.textContent = selN;
         selEl.hidden = selN === 0;
-        document.getElementById("emptyState").hidden = list.length > 0;
+        document.getElementById("emptyState").hidden = (mainList.length + dlOnlyList.length) > 0;
 
         var main = document.getElementById("list");
         main.innerHTML = "";
@@ -819,9 +845,6 @@
         var todayStr = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
         var tmr = new Date(now.getTime() + 86400000);
         var tmrStr = tmr.getFullYear() + "-" + String(tmr.getMonth() + 1).padStart(2, "0") + "-" + String(tmr.getDate()).padStart(2, "0");
-
-        if (state.range) { renderRangeSections(main, list, now, todayStr, tmrStr); return; }
-        if (state.newParam) { renderNewSections(main, list, now, todayStr, tmrStr); return; }
 
         var groups = [], byDate = {};
         list.forEach(function (ev) {
@@ -856,103 +879,51 @@
           sec.appendChild(ul);
           main.appendChild(sec);
         });
-      }
 
-      // URLパラメータ絞り込みビューの描画：開催セクション（日付ごと）＋締切のみセクションの2段構成
-      function renderRangeSections(main, list, now, todayStr, tmrStr) {
-        var held = [], dlOnly = [];
-        list.forEach(function (ev) {
-          if (inRange(ev.date, state.range)) held.push(ev); else dlOnly.push(ev);
-        });
-        held.sort(function (a, b) { return evDateTime(a) - evDateTime(b); });
-        dlOnly.sort(function (a, b) {
-          var da = evDeadline(a), db = evDeadline(b);
-          if (da && db) return da - db;
-          if (da) return -1;
-          if (db) return 1;
-          return evDateTime(a) - evDateTime(b);
-        });
-        // 締切件数は「締切日が範囲内」の大会を数える（開催日も範囲内の大会を含む。朝版の「締切○件」と同じ数え方）
-        var dlCount = 0;
-        list.forEach(function (ev) { var d = deadlineDateStr(ev); if (d && inRange(d, state.range)) dlCount++; });
-        var lead = fmtPeriodDate(state.range.from, false);
-        if (state.range.from !== state.range.to) lead += "〜 " + fmtPeriodDate(state.range.to, false);
-        document.getElementById("periodText").textContent = lead + "の開催" + held.length + "件・締切" + dlCount + "件";
-        document.getElementById("totalCount").textContent = list.length;
+        // 締切日のみが対象期間内の大会は、別セクションに分けて表示する
+        if (dlOnlyList.length) {
+          var banner = document.createElement("div");
+          banner.className = "dl-banner";
+          var bh = document.createElement("h2");
+          bh.textContent = "締切のみ該当する大会";
+          banner.appendChild(bh);
+          var bp = document.createElement("p");
+          bp.textContent = "開催日は対象期間の外ですが、締切日が対象期間内にある大会です。";
+          banner.appendChild(bp);
+          main.appendChild(banner);
 
-        var byDate = {};
-        var groups = [];
-        held.forEach(function (ev) {
-          if (!byDate[ev.date]) { byDate[ev.date] = []; groups.push(ev.date); }
-          byDate[ev.date].push(ev);
-        });
-        groups.forEach(function (dateKey) {
-          var sec = document.createElement("section");
-          sec.className = "day";
-          var d = new Date(dateKey + "T00:00:00");
-          var head = document.createElement("div");
-          head.className = "day-head";
-          var rel = "";
-          if (dateKey === todayStr) rel = '<span class="drel">今日</span>';
-          else if (dateKey === tmrStr) rel = '<span class="drel soon">明日</span>';
-          head.innerHTML =
-            '<span class="dnum num">' + (d.getMonth() + 1) + "." + d.getDate() + '</span>' +
-            '<span class="dmeta"><span class="dyear num">' + d.getFullYear() + '</span>' +
-            '<span class="ddow">（' + DOW_JA[d.getDay()] + ' / ' + DOW_EN[d.getDay()] + '）</span></span>' + rel;
-          sec.appendChild(head);
-          var ul = document.createElement("ul");
-          ul.className = "events";
-          byDate[dateKey].forEach(function (ev) { ul.appendChild(eventEl(ev, now)); });
-          sec.appendChild(ul);
-          main.appendChild(sec);
-        });
-        if (dlOnly.length) {
-          var sec2 = document.createElement("section");
-          sec2.className = "day";
-          var head2 = document.createElement("div");
-          head2.className = "day-head";
-          head2.innerHTML =
-            '<span class="dnum num">締切</span>' +
-            '<span class="dmeta"><span class="ddow">（' + (state.range.from === state.range.to ? "本日が締切の大会" : "この期間が締切の大会") + '）</span></span>';
-          sec2.appendChild(head2);
-          var ul2 = document.createElement("ul");
-          ul2.className = "events";
-          dlOnly.forEach(function (ev) { ul2.appendChild(eventEl(ev, now, true)); });
-          sec2.appendChild(ul2);
-          main.appendChild(sec2);
+          var dlGroups = [], dlByDate = {};
+          dlOnlyList.forEach(function (ev) {
+            if (!dlByDate[ev.date]) { dlByDate[ev.date] = []; dlGroups.push(ev.date); }
+            dlByDate[ev.date].push(ev);
+          });
+          if (state.sort === "deadline") {
+            dlGroups = [null];
+            dlByDate = { null: dlOnlyList };
+          }
+          dlGroups.forEach(function (dateKey) {
+            var sec2 = document.createElement("section");
+            sec2.className = "day";
+            if (dateKey) {
+              var d2 = new Date(dateKey + "T00:00:00");
+              var head2 = document.createElement("div");
+              head2.className = "day-head";
+              var rel2 = "";
+              if (dateKey === todayStr) rel2 = '<span class="drel">今日</span>';
+              else if (dateKey === tmrStr) rel2 = '<span class="drel soon">明日</span>';
+              head2.innerHTML =
+                '<span class="dnum num">' + (d2.getMonth() + 1) + "." + d2.getDate() + '</span>' +
+                '<span class="dmeta"><span class="dyear num">' + d2.getFullYear() + '</span>' +
+                '<span class="ddow">（' + DOW_JA[d2.getDay()] + ' / ' + DOW_EN[d2.getDay()] + '）</span></span>' + rel2;
+              sec2.appendChild(head2);
+            }
+            var ul2 = document.createElement("ul");
+            ul2.className = "events";
+            dlByDate[dateKey].forEach(function (ev) { ul2.appendChild(eventEl(ev, now)); });
+            sec2.appendChild(ul2);
+            main.appendChild(sec2);
+          });
         }
-      }
-
-      // 新着ビュー (?n=YYYYMMDD) の描画：登録日が一致する大会を開催日ごとに並べ、リード文を新着件数にする
-      function renderNewSections(main, list, now, todayStr, tmrStr) {
-        document.getElementById("periodText").textContent = fmtPeriodDate(state.newParam, true) + "の新着" + list.length + "件";
-        document.getElementById("totalCount").textContent = list.length;
-        var byDate = {};
-        var groups = [];
-        list.forEach(function (ev) {
-          if (!byDate[ev.date]) { byDate[ev.date] = []; groups.push(ev.date); }
-          byDate[ev.date].push(ev);
-        });
-        groups.forEach(function (dateKey) {
-          var sec = document.createElement("section");
-          sec.className = "day";
-          var d = new Date(dateKey + "T00:00:00");
-          var head = document.createElement("div");
-          head.className = "day-head";
-          var rel = "";
-          if (dateKey === todayStr) rel = '<span class="drel">今日</span>';
-          else if (dateKey === tmrStr) rel = '<span class="drel soon">明日</span>';
-          head.innerHTML =
-            '<span class="dnum num">' + (d.getMonth() + 1) + "." + d.getDate() + '</span>' +
-            '<span class="dmeta"><span class="dyear num">' + d.getFullYear() + '</span>' +
-            '<span class="ddow">（' + DOW_JA[d.getDay()] + ' / ' + DOW_EN[d.getDay()] + '）</span></span>' + rel;
-          sec.appendChild(head);
-          var ul = document.createElement("ul");
-          ul.className = "events";
-          byDate[dateKey].forEach(function (ev) { ul.appendChild(eventEl(ev, now)); });
-          sec.appendChild(ul);
-          main.appendChild(sec);
-        });
       }
 
       function safeUrl(u) {
@@ -962,7 +933,7 @@
         } catch (e) { return "#"; }
       }
 
-      function eventEl(ev, now, showDate) {
+      function eventEl(ev, now) {
         var li = document.createElement("li");
         li.className = "event" + (evDateTime(ev) < now ? " past" : "");
 
@@ -1015,13 +986,6 @@
 
         var meta = document.createElement("div");
         meta.className = "meta";
-        if (showDate) {
-          // 締切のみセクションでは開催日が範囲外のため、開催日を明記する
-          var ed = document.createElement("span");
-          ed.className = "evdate";
-          ed.textContent = "開催 " + fmtPeriodDate(ev.date, false);
-          meta.appendChild(ed);
-        }
         var dl = evDeadline(ev);
         if (dl) {
           var closed = dl < now;
@@ -1046,53 +1010,39 @@
         return li;
       }
 
+      function clearUrlFilter() {
+        if (!urlFilter) return;
+        urlFilter = null;
+        urlLock = false;
+        try { window.history.replaceState(null, "", window.location.pathname); } catch (e) {}
+        setFilters(true);
+        render();
+      }
+      document.getElementById("urlClearBtn").addEventListener("click", clearUrlFilter);
+
       document.getElementById("q").addEventListener("input", function (e) { state.q = e.target.value.trim(); render(); });
       document.getElementById("sort").addEventListener("change", function (e) { state.sort = e.target.value; render(); });
       var datePickEl = document.getElementById("datePick");
       var dateClearEl = document.getElementById("dateClear");
       datePickEl.addEventListener("change", function (e) {
-        var v = e.target.value;
-        if ((state.range || state.newParam) && v) {
-          // 絞り込みビューでは日付選択＝その単日への絞り込み直し（URLも書き換える）
-          state.range = { from: v, to: v };
-          state.newParam = null;
-          state.date = "";
-          try { history.replaceState(null, "", rangeQuery(state.range)); } catch (err) {}
-          dateClearEl.hidden = false;
-        } else {
-          state.date = v;
-          dateClearEl.hidden = !v;
-        }
+        state.date = e.target.value;
+        dateClearEl.hidden = !state.date;
         render();
       });
       dateClearEl.addEventListener("click", function () {
-        if (state.fromParam && state.origRange) {
-          // 絞り込みビューでは元のパラメータ範囲に戻す
-          state.range = state.origRange;
-          state.newParam = null;
-          state.date = "";
-          datePickEl.value = state.origRange.from === state.origRange.to ? state.origRange.from : "";
-          dateClearEl.hidden = state.origRange.from !== state.origRange.to;
-          try { history.replaceState(null, "", rangeQuery(state.origRange)); } catch (err) {}
-        } else if (state.fromParam && state.origNewParam) {
-          // 新着ビューでは元の新着パラメータに戻す
-          state.newParam = state.origNewParam;
-          state.range = null;
-          state.date = "";
-          datePickEl.value = "";
-          dateClearEl.hidden = true;
-          try { history.replaceState(null, "", newQuery(state.origNewParam)); } catch (err) {}
-        } else {
-          state.date = "";
-          datePickEl.value = "";
-          dateClearEl.hidden = true;
-        }
+        state.date = "";
+        datePickEl.value = "";
+        dateClearEl.hidden = true;
         render();
       });
       document.getElementById("clearBtn").addEventListener("click", function () {
+        if (urlFilter) {
+          urlFilter = null;
+          urlLock = false;
+          try { window.history.replaceState(null, "", window.location.pathname); } catch (e) {}
+          setFilters(true);
+        }
         state.q = ""; state.rules = {}; state.tags = {}; state.openOnly = false; state.newOnly = false; state.date = ""; state.showPast = false;
-        state.range = null; state.origRange = null; state.newParam = null; state.origNewParam = null; state.fromParam = false;
-        try { history.replaceState(null, "", window.location.pathname); } catch (err) {}
         document.getElementById("q").value = "";
         datePickEl.value = "";
         dateClearEl.hidden = true;
@@ -1106,6 +1056,7 @@
       var filtersOpen = true;
       var autoCollapsed = false;
       var manualHold = false;
+      var urlLock = false;
       function setFilters(open) {
         filtersOpen = open;
         controlsEl.classList.toggle("collapsed", !open);
@@ -1114,6 +1065,7 @@
       toggleBtn.addEventListener("click", function () {
         manualHold = true;
         autoCollapsed = false;
+        urlLock = false;
         setFilters(!filtersOpen);
       });
       var ticking = false;
@@ -1125,8 +1077,7 @@
           var y = window.scrollY || window.pageYOffset;
           if (y <= 40) {
             manualHold = false;
-            // 絞り込みビュー（URLパラメータ）では開いたままの畳んだ状態を保つ
-            if (!filtersOpen && !state.fromParam) { autoCollapsed = false; setFilters(true); }
+            if (!filtersOpen && !urlLock) { autoCollapsed = false; setFilters(true); }
           } else if (y > 160 && filtersOpen && !manualHold) {
             autoCollapsed = true;
             setFilters(false);
@@ -1159,25 +1110,9 @@
       });
       updateBackToTop();
 
-      // URLパラメータ付きで開いた場合（Xの当日案内ポストからの導線）は絞り込みビューで開き、絞り込みUIは畳んだ状態にする
-      var paramNew = readNewParam();
-      var paramRange = paramNew ? null : readRangeParams();
-      if (paramNew) {
-        state.newParam = paramNew;
-        state.origNewParam = paramNew;
-        state.fromParam = true;
-        setFilters(false);
-        manualHold = true;
-      } else if (paramRange) {
-        state.range = paramRange;
-        state.origRange = paramRange;
-        state.fromParam = true;
-        if (paramRange.from === paramRange.to) datePickEl.value = paramRange.from;
-        setFilters(false);
-        manualHold = true;
-      }
-
       buildChips();
+      // URL絞り込み表示のときは、絞り込みUIを畳んだ状態で開く
+      if (urlFilter) { urlLock = true; setFilters(false); }
       render();
     </script>
   </body>
