@@ -67,16 +67,19 @@
 
       /* ---------- lead ---------- */
       .lead { padding: 22px 0 4px; border-left: 6px solid var(--accent); padding-left: 14px; margin-top: 18px; }
-      .lead h1 { font-size: 22px; font-weight: 900; margin: 0 0 4px; letter-spacing: .02em; }
+      .lead h1 { font-size: 22px; font-weight: 900; margin: 0; letter-spacing: .02em; }
+      .lead-title-row { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; margin: 0 0 6px; }
       .lead p { margin: 0; color: var(--ink-2); font-size: 13.5px; }
       .lead .period { font-weight: 700; color: var(--ink); }
-      .lead .count-badge {
+      .lead .scope-count { font-weight: 900; color: var(--ink); white-space: nowrap; }
+      .lead .total-badge {
         display: inline-block;
         background: var(--accent); color: var(--accent-ink);
-        font-weight: 900; font-size: 15px; line-height: 1.5;
-        border-radius: 999px; padding: 0 10px;
+        font-weight: 900; font-size: 13.5px; line-height: 1.5;
+        border-radius: 999px; padding: 2px 11px;
         white-space: nowrap;
       }
+      .lead .total-badge .num { font-size: 15px; }
       .lead .lead-note { margin-top: 6px; font-size: 11.5px; color: var(--ink-3); }
 
       /* ---------- controls ---------- */
@@ -364,8 +367,11 @@
   <body>
     <div class="wrap">
       <div class="lead">
-        <h1>Splatoon3 コミュニティ大会データベース</h1>
-        <p id="leadText">掲載対象：<span class="period num" id="periodText">2026.11.23（月 / Mon）〜 12.27（日 / Sun）</span> 開催予定分・<span class="count-badge">登録全<span class="num" id="totalCount">107</span>件</span>。タグやルールで絞り込んで、気になる大会の詳細ページへ飛べます。</p>
+        <div class="lead-title-row">
+          <h1>Splatoon3 コミュニティ大会データベース</h1>
+          <span class="total-badge">収録大会 <span class="num" id="totalCount">107</span>件</span>
+        </div>
+        <p id="leadText">掲載対象：<span class="period num" id="periodText">2026.11.23（月 / Mon）〜 12.27（日 / Sun）</span> 開催予定分・全<span class="scope-count"><span class="num" id="scopeCount">107</span>件</span>。タグやルールで絞り込んで、気になる大会の詳細ページへ飛べます。</p>
         <p class="lead-note">※掲載されている内容は収集時点のものです。最新の情報は各大会の運営・主催者様にご確認ください。</p>
         <div id="urlLead" hidden>
           <p id="urlLeadText"></p>
@@ -672,7 +678,8 @@
         var s = (withYear ? d.getFullYear() + "." : "") + (d.getMonth() + 1) + "." + d.getDate();
         return s + "（" + DOW_JA[d.getDay()] + " / " + DOW_EN[d.getDay()] + "）";
       }
-      // リード文の期間表記と総件数を、表示対象（トグル状態）に合わせて更新する
+      // リード文の期間表記と表示範囲の件数を、表示対象（トグル状態）に合わせて更新する。
+      // 見出し横の「収録大会」バッジは常にデータ全件数で、表示範囲では変わらない
       function updateScope() {
         var scope = scopeEvents();
         var periodEl = document.getElementById("periodText");
@@ -686,7 +693,8 @@
         } else {
           periodEl.textContent = "表示対象の大会なし";
         }
-        document.getElementById("totalCount").textContent = scope.length;
+        document.getElementById("totalCount").textContent = EVENTS.length;
+        document.getElementById("scopeCount").textContent = scope.length;
         updateChipCounts();
       }
 
