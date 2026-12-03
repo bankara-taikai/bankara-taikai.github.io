@@ -300,21 +300,6 @@
   {
    "date": "2026-11-28",
    "time": "20:00",
-   "name": "ナワバリフェス2026秋 王者決定戦",
-   "format": "4vs4",
-   "rule": "ナワバリ",
-   "cost": "無制限",
-   "offline": false,
-   "deadline": "",
-   "url": "https://ikanakama.ink/events/22447",
-   "tags": [
-    "ナワバリ"
-   ],
-   "added": "2026-11-22"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "20:00",
    "name": "GranDreamCUP",
    "format": "4vs4",
    "rule": "ガチエリア",
@@ -326,6 +311,21 @@
     "コスト制",
     "XP帯指定",
     "配信者限定"
+   ],
+   "added": "2026-11-22"
+  },
+  {
+   "date": "2026-11-28",
+   "time": "20:00",
+   "name": "ナワバリフェス2026秋 王者決定戦",
+   "format": "4vs4",
+   "rule": "ナワバリ",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "",
+   "url": "https://ikanakama.ink/events/22447",
+   "tags": [
+    "ナワバリ"
    ],
    "added": "2026-11-22"
   },
@@ -491,18 +491,18 @@
    "added": "2026-11-22"
   },
   {
-   "cost": "",
    "date": "2026-11-30",
-   "deadline": "2026-11-30 21:15",
-   "format": "",
+   "time": "21:30",
    "name": "ごにょ杯 ナワバリ #20",
-   "offline": false,
+   "format": "",
    "rule": "ナワバリ",
+   "cost": "",
+   "offline": false,
+   "deadline": "2026-11-30 21:15",
+   "url": "https://ikanakama.ink/events/22886",
    "tags": [
     "ナワバリ"
    ],
-   "time": "21:30",
-   "url": "https://ikanakama.ink/events/22886",
    "added": "2026-11-22"
   },
   {
@@ -551,18 +551,18 @@
    "added": "2026-11-26"
   },
   {
-   "cost": "",
    "date": "2026-12-04",
-   "deadline": "2026-12-04 21:00",
-   "format": "4vs4",
+   "time": "21:00",
    "name": "あにゃむす杯",
-   "offline": false,
+   "format": "4vs4",
    "rule": "ナワバリ",
+   "cost": "",
+   "offline": false,
+   "deadline": "2026-12-04 21:00",
+   "url": "https://ikanakama.ink/events/22736",
    "tags": [
     "ナワバリ"
    ],
-   "time": "21:00",
-   "url": "https://ikanakama.ink/events/22736",
    "added": "2026-11-22"
   },
   {
@@ -582,33 +582,18 @@
    "recheck": true
   },
   {
-   "cost": "無制限",
    "date": "2026-12-05",
-   "deadline": "2026-10-31 23:59",
-   "format": "4vs4",
+   "time": "12:00",
    "name": "AREA CUP Live!",
-   "offline": true,
+   "format": "4vs4",
    "rule": "ガチエリア",
+   "cost": "無制限",
+   "offline": true,
+   "deadline": "2026-10-31 23:59",
+   "url": "https://ikanakama.ink/events/20906",
    "tags": [
     "オフライン"
    ],
-   "time": "12:00",
-   "url": "https://ikanakama.ink/events/20906",
-   "added": "2026-11-22"
-  },
-  {
-   "cost": "無制限",
-   "date": "2026-12-05",
-   "deadline": "2026-12-05 20:30",
-   "format": "4vs4",
-   "name": "第2回カーボン必須杯",
-   "offline": false,
-   "rule": "ガチエリア",
-   "tags": [
-    "ブキ統一"
-   ],
-   "time": "21:00",
-   "url": "https://ikanakama.ink/events/21928",
    "added": "2026-11-22"
   },
   {
@@ -628,93 +613,108 @@
    "added": "2026-11-26"
   },
   {
-   "cost": "コスト8200未満／9600未満／11000未満（部門別）",
    "date": "2026-12-05",
-   "deadline": "2026-12-05 21:00",
+   "time": "21:00",
+   "name": "第2回カーボン必須杯",
    "format": "4vs4",
-   "name": "Blitz Cup -電光石火- 老若男女ガチアサリ",
-   "offline": false,
-   "rule": "ガチアサリ",
-   "tags": [
-    "コスト制"
-   ],
-   "time": "22:00",
-   "url": "https://ikanakama.ink/events/22620",
-   "added": "2026-11-22"
-  },
-  {
-   "cost": "コスト8400以下",
-   "date": "2026-12-05",
-   "deadline": "2026-12-05 00:00",
-   "format": "4vs4",
-   "name": "CORE RANGE CUP",
-   "offline": false,
    "rule": "ガチエリア",
-   "tags": [
-    "コスト制"
-   ],
-   "time": "22:00",
-   "url": "https://ikanakama.ink/events/22772",
-   "added": "2026-11-22"
-  },
-  {
-   "cost": "コスト9200以下",
-   "date": "2026-12-05",
-   "deadline": "2026-12-05 18:00",
-   "format": "4vs4",
-   "name": "HaruiLobby -Vol.5-",
-   "offline": false,
-   "rule": "ガチエリア",
-   "tags": [
-    "コスト制"
-   ],
-   "time": "22:00",
-   "url": "https://ikanakama.ink/events/22800",
-   "added": "2026-11-22"
-  },
-  {
-   "cost": "ペアコスト5250以上5500以下",
-   "date": "2026-12-05",
-   "deadline": "2026-12-05 22:00",
-   "format": "2vs2 / 4vs4",
-   "name": "ペアマッチングてり杯",
-   "offline": false,
-   "rule": "ガチエリア",
-   "tags": [
-    "コスト制"
-   ],
-   "time": "22:00",
-   "url": "https://ikanakama.ink/events/22473",
-   "added": "2026-11-22"
-  },
-  {
    "cost": "無制限",
-   "date": "2026-12-05",
-   "deadline": "2026-12-05 21:30",
-   "format": "4vs4",
-   "name": "第1回にあのっち杯",
    "offline": false,
-   "rule": "ガチエリア",
+   "deadline": "2026-12-05 20:30",
+   "url": "https://ikanakama.ink/events/21928",
    "tags": [
     "ブキ統一"
    ],
-   "time": "22:00",
-   "url": "https://ikanakama.ink/events/22827",
    "added": "2026-11-22"
   },
   {
-   "cost": "コスト11800以下",
    "date": "2026-12-05",
-   "deadline": "2026-12-05 21:45",
+   "time": "22:00",
+   "name": "Blitz Cup -電光石火- 老若男女ガチアサリ",
    "format": "4vs4",
-   "name": "第2回じみー生誕祭",
+   "rule": "ガチアサリ",
+   "cost": "コスト8200未満／9600未満／11000未満（部門別）",
    "offline": false,
-   "rule": "ガチエリア",
+   "deadline": "2026-12-05 21:00",
+   "url": "https://ikanakama.ink/events/22620",
    "tags": [
     "コスト制"
    ],
+   "added": "2026-11-22"
+  },
+  {
+   "date": "2026-12-05",
    "time": "22:00",
+   "name": "CORE RANGE CUP",
+   "format": "4vs4",
+   "rule": "ガチエリア",
+   "cost": "コスト8400以下",
+   "offline": false,
+   "deadline": "2026-12-05 00:00",
+   "url": "https://ikanakama.ink/events/22772",
+   "tags": [
+    "コスト制"
+   ],
+   "added": "2026-11-22"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "22:00",
+   "name": "HaruiLobby -Vol.5-",
+   "format": "4vs4",
+   "rule": "ガチエリア",
+   "cost": "コスト9200以下",
+   "offline": false,
+   "deadline": "2026-12-05 18:00",
+   "url": "https://ikanakama.ink/events/22800",
+   "tags": [
+    "コスト制"
+   ],
+   "added": "2026-11-22"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "22:00",
+   "name": "ペアマッチングてり杯",
+   "format": "2vs2 / 4vs4",
+   "rule": "ガチエリア",
+   "cost": "ペアコスト5250以上5500以下",
+   "offline": false,
+   "deadline": "2026-12-05 22:00",
+   "url": "https://ikanakama.ink/events/22473",
+   "tags": [
+    "コスト制"
+   ],
+   "added": "2026-11-22"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "22:00",
+   "name": "第1回にあのっち杯",
+   "format": "4vs4",
+   "rule": "ガチエリア",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-05 21:30",
+   "url": "https://ikanakama.ink/events/22827",
+   "tags": [
+    "ブキ統一"
+   ],
+   "added": "2026-11-22"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "22:00",
+   "name": "第2回じみー生誕祭",
+   "format": "4vs4",
+   "rule": "ガチエリア",
+   "cost": "コスト11800以下",
+   "offline": false,
+   "deadline": "2026-12-05 21:45",
    "url": "https://ikanakama.ink/events/22835",
+   "tags": [
+    "コスト制"
+   ],
    "added": "2026-11-22"
   },
   {
@@ -734,6 +734,21 @@
   },
   {
    "date": "2026-12-05",
+   "time": "22:30",
+   "name": "第二回40歳以上最強決定戦",
+   "format": "",
+   "rule": "ガチエリア",
+   "cost": "",
+   "offline": false,
+   "deadline": "2026-12-05 21:30",
+   "url": "https://x.com/manysmiletaikai/status/2125527014727893269",
+   "tags": [
+    "年齢制限"
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-05",
    "time": "",
    "name": "ギャモ杯U-80",
    "format": "4vs4",
@@ -746,95 +761,95 @@
    "added": "2026-11-24"
   },
   {
-   "cost": "無制限",
    "date": "2026-12-06",
-   "deadline": "2026-12-06 20:50",
-   "format": "2vs2",
+   "time": "21:00",
    "name": "うれっしーイカップル杯",
-   "offline": false,
+   "format": "2vs2",
    "rule": "ガチエリア",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-06 20:50",
+   "url": "https://ikanakama.ink/events/22813",
    "tags": [
     "男女限定"
    ],
-   "time": "21:00",
-   "url": "https://ikanakama.ink/events/22813",
    "added": "2026-11-22"
   },
   {
-   "cost": "無制限",
    "date": "2026-12-06",
-   "deadline": "2026-12-06 20:30",
-   "format": "4vs4",
+   "time": "21:00",
    "name": "亜種武器杯",
-   "offline": false,
+   "format": "4vs4",
    "rule": "ガチエリア",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-06 20:30",
+   "url": "https://ikanakama.ink/events/22765",
    "tags": [
     "ブキ統一"
    ],
-   "time": "21:00",
-   "url": "https://ikanakama.ink/events/22765",
    "added": "2026-11-22"
   },
   {
-   "cost": "",
    "date": "2026-12-07",
-   "deadline": "2026-12-07 21:00",
-   "format": "4vs4",
+   "time": "22:00",
    "name": "てり杯 24-27部門",
-   "offline": false,
+   "format": "4vs4",
    "rule": "ガチエリア",
+   "cost": "",
+   "offline": false,
+   "deadline": "2026-12-07 21:00",
+   "url": "https://ikanakama.ink/events/22757",
    "tags": [
     "XP帯指定"
    ],
-   "time": "22:00",
-   "url": "https://ikanakama.ink/events/22757",
    "added": "2026-11-22"
   },
   {
-   "cost": "コスト9200以下",
    "date": "2026-12-11",
-   "deadline": "2026-12-06 06:00",
-   "format": "4vs4",
+   "time": "21:00",
    "name": "オタク杯3.5 文化祭～Revenge～",
-   "offline": false,
+   "format": "4vs4",
    "rule": "ナワバリ",
+   "cost": "コスト9200以下",
+   "offline": false,
+   "deadline": "2026-12-06 06:00",
+   "url": "https://ikanakama.ink/events/22823",
    "tags": [
     "コスト制",
     "ナワバリ",
     "推し限定"
    ],
-   "time": "21:00",
-   "url": "https://ikanakama.ink/events/22823",
    "added": "2026-11-22"
   },
   {
-   "cost": "無制限",
    "date": "2026-12-11",
-   "deadline": "2026-12-11 20:30",
-   "format": "2vs2",
+   "time": "21:00",
    "name": "第二回 ドリンクごくごく杯 ～クリスマスパーティーナイト～",
-   "offline": false,
+   "format": "2vs2",
    "rule": "ガチエリア",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-11 20:30",
+   "url": "https://ikanakama.ink/events/22836",
    "tags": [
     "ブキ統一"
    ],
-   "time": "21:00",
-   "url": "https://ikanakama.ink/events/22836",
    "added": "2026-11-22"
   },
   {
-   "cost": "コスト10800以下",
    "date": "2026-12-11",
-   "deadline": "2026-12-10 23:59",
-   "format": "4vs4",
+   "time": "22:00",
    "name": "第2回 Symphony Cup",
-   "offline": false,
+   "format": "4vs4",
    "rule": "ガチエリア",
+   "cost": "コスト10800以下",
+   "offline": false,
+   "deadline": "2026-12-10 23:59",
+   "url": "https://ikanakama.ink/events/22805",
    "tags": [
     "コスト制"
    ],
-   "time": "22:00",
-   "url": "https://ikanakama.ink/events/22805",
    "added": "2026-11-22"
   },
   {
@@ -867,154 +882,139 @@
    "added": "2026-11-26"
   },
   {
-   "cost": "無制限",
    "date": "2026-12-12",
-   "deadline": "2026-12-12 20:30",
-   "format": "2vs2",
-   "name": "星座いかっぷる",
-   "offline": false,
-   "rule": "ガチエリア",
-   "tags": [
-    "星座制限"
-   ],
    "time": "21:00",
-   "url": "https://ikanakama.ink/events/22939",
-   "added": "2026-11-27"
-  },
-  {
-   "cost": "",
-   "date": "2026-12-12",
-   "deadline": "2026-12-12 20:50",
-   "format": "4vs4",
    "name": "星屑ロンリネス杯 #4",
-   "offline": false,
+   "format": "4vs4",
    "rule": "ガチエリア",
+   "cost": "",
+   "offline": false,
+   "deadline": "2026-12-12 20:50",
+   "url": "https://ikanakama.ink/events/22755",
    "tags": [
     "パワー帯指定"
    ],
-   "time": "21:00",
-   "url": "https://ikanakama.ink/events/22755",
    "added": "2026-11-22"
   },
   {
-   "cost": "無制限",
    "date": "2026-12-12",
-   "deadline": "2026-12-12 20:45",
-   "format": "4vs4",
-   "name": "第1回 思い立ったが吉日！杯 ~武器ランダム~",
-   "offline": false,
+   "time": "21:00",
+   "name": "星座いかっぷる",
+   "format": "2vs2",
    "rule": "ガチエリア",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-12 20:30",
+   "url": "https://ikanakama.ink/events/22939",
+   "tags": [
+    "星座制限"
+   ],
+   "added": "2026-11-27"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "21:00",
+   "name": "第1回 思い立ったが吉日！杯 ~武器ランダム~",
+   "format": "4vs4",
+   "rule": "ガチエリア",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-12 20:45",
+   "url": "https://ikanakama.ink/events/22775",
    "tags": [
     "ブキランダム"
    ],
-   "time": "21:00",
-   "url": "https://ikanakama.ink/events/22775",
    "added": "2026-11-22"
   },
   {
-   "cost": "無制限",
    "date": "2026-12-12",
-   "deadline": "2026-12-12 20:50",
-   "format": "2vs2",
+   "time": "21:00",
    "name": "第1回武器統一わさっぷる！",
-   "offline": false,
+   "format": "2vs2",
    "rule": "ガチエリア",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-12 20:50",
+   "url": "https://ikanakama.ink/events/22425",
    "tags": [
     "ブキ統一"
    ],
-   "time": "21:00",
-   "url": "https://ikanakama.ink/events/22425",
    "added": "2026-11-22"
   },
   {
-   "cost": "コスト10000以下",
    "date": "2026-12-12",
-   "deadline": "2026-12-12 20:00",
-   "format": "4vs4",
+   "time": "21:00",
    "name": "第六回龍鱗杯",
-   "offline": false,
+   "format": "4vs4",
    "rule": "ガチヤグラ",
+   "cost": "コスト10000以下",
+   "offline": false,
+   "deadline": "2026-12-12 20:00",
+   "url": "https://ikanakama.ink/events/22852",
    "tags": [
     "コスト制"
    ],
-   "time": "21:00",
-   "url": "https://ikanakama.ink/events/22852",
    "added": "2026-11-22"
   },
   {
-   "cost": "",
    "date": "2026-12-12",
-   "deadline": "2026-12-12 21:00",
-   "format": "",
+   "time": "21:30",
    "name": "ごにょ杯 ナワバリ EXTRA",
-   "offline": false,
+   "format": "",
    "rule": "ナワバリ",
+   "cost": "",
+   "offline": false,
+   "deadline": "2026-12-12 21:00",
+   "url": "https://ikanakama.ink/events/22815",
    "tags": [
     "ナワバリ"
    ],
-   "time": "21:30",
-   "url": "https://ikanakama.ink/events/22815",
    "added": "2026-11-22"
   },
   {
-   "cost": "コスト9600以下",
    "date": "2026-12-12",
-   "deadline": "2026-12-11 22:00",
+   "time": "22:00",
+   "name": "🌱第9回わかあつ杯 ヤグラ10000 更新時期で軽減あり🌱",
    "format": "4vs4",
-   "name": "しるべ杯9600",
+   "rule": "ガチヤグラ",
+   "cost": "コスト10000以下",
    "offline": false,
-   "rule": "ガチエリア",
+   "deadline": "2026-12-12 00:00",
+   "url": "https://ikanakama.ink/events/22927",
    "tags": [
     "コスト制"
    ],
-   "time": "22:00",
-   "url": "https://ikanakama.ink/events/22769",
    "added": "2026-11-22"
   },
   {
-   "cost": "コスト10800以下",
    "date": "2026-12-12",
-   "deadline": "2026-12-11 22:00",
+   "time": "22:00",
+   "name": "しるべ杯9600",
    "format": "4vs4",
-   "name": "はぜカップ",
+   "rule": "ガチエリア",
+   "cost": "コスト9600以下",
    "offline": false,
+   "deadline": "2026-12-11 22:00",
+   "url": "https://ikanakama.ink/events/22769",
+   "tags": [
+    "コスト制"
+   ],
+   "added": "2026-11-22"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "22:00",
+   "name": "はぜカップ",
+   "format": "4vs4",
    "rule": "ナワバリ",
+   "cost": "コスト10800以下",
+   "offline": false,
+   "deadline": "2026-12-11 22:00",
+   "url": "https://ikanakama.ink/events/22826",
    "tags": [
     "コスト制",
     "ナワバリ"
    ],
-   "time": "22:00",
-   "url": "https://ikanakama.ink/events/22826",
-   "added": "2026-11-22"
-  },
-  {
-   "cost": "無制限",
-   "date": "2026-12-12",
-   "deadline": "2026-12-10 22:00",
-   "format": "",
-   "name": "編成固定杯",
-   "offline": false,
-   "rule": "",
-   "tags": [
-    "ブキ統一"
-   ],
-   "time": "22:00",
-   "url": "https://ikanakama.ink/events/22821",
-   "added": "2026-11-22"
-  },
-  {
-   "cost": "コスト10000以下",
-   "date": "2026-12-12",
-   "deadline": "2026-12-12 00:00",
-   "format": "4vs4",
-   "name": "🌱第9回わかあつ杯 ヤグラ10000 更新時期で軽減あり🌱",
-   "offline": false,
-   "rule": "ガチヤグラ",
-   "tags": [
-    "コスト制"
-   ],
-   "time": "22:00",
-   "url": "https://ikanakama.ink/events/22927",
    "added": "2026-11-22"
   },
   {
@@ -1033,58 +1033,73 @@
    "added": "2026-11-26"
   },
   {
-   "cost": "",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "name": "編成固定杯",
+   "format": "",
+   "rule": "",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-10 22:00",
+   "url": "https://ikanakama.ink/events/22821",
+   "tags": [
+    "ブキ統一"
+   ],
+   "added": "2026-11-22"
+  },
+  {
    "date": "2026-12-13",
-   "deadline": "2026-12-10 23:59",
-   "format": "4vs4",
+   "time": "14:30",
    "name": "いかてらす #4 ナワバリバトル",
-   "offline": true,
+   "format": "4vs4",
    "rule": "ナワバリ",
+   "cost": "",
+   "offline": true,
+   "deadline": "2026-12-10 23:59",
+   "url": "https://ikanakama.ink/events/22720",
    "tags": [
     "オフライン",
     "ナワバリ"
    ],
-   "time": "14:30",
-   "url": "https://ikanakama.ink/events/22720",
    "added": "2026-11-22"
   },
   {
-   "cost": "無制限",
    "date": "2026-12-13",
-   "deadline": "2026-12-13 20:30",
-   "format": "4vs4",
+   "time": "21:00",
    "name": "EMBLEMS #16",
-   "offline": false,
+   "format": "4vs4",
    "rule": "ナワバリ／ガチエリア／ガチヤグラ／ガチホコ／ガチアサリ",
-   "tags": [],
-   "time": "21:00",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-13 20:30",
    "url": "https://ikanakama.ink/events/22866",
-   "added": "2026-11-22"
-  },
-  {
-   "cost": "無制限",
-   "date": "2026-12-13",
-   "deadline": "2026-12-13 20:45",
-   "format": "2vs2",
-   "name": "第3回 つなめろっぷる",
-   "offline": false,
-   "rule": "ガチエリア",
    "tags": [],
-   "time": "21:00",
-   "url": "https://ikanakama.ink/events/22778",
    "added": "2026-11-22"
   },
   {
-   "cost": "無制限",
    "date": "2026-12-13",
-   "deadline": "2026-12-13 21:00",
-   "format": "",
+   "time": "21:00",
    "name": "ガチアサリの日杯 無制限スイスドロー",
-   "offline": false,
+   "format": "",
    "rule": "ガチアサリ",
-   "tags": [],
-   "time": "21:00",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-13 21:00",
    "url": "https://ikanakama.ink/events/22621",
+   "tags": [],
+   "added": "2026-11-22"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "21:00",
+   "name": "第3回 つなめろっぷる",
+   "format": "2vs2",
+   "rule": "ガチエリア",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-13 20:45",
+   "url": "https://ikanakama.ink/events/22778",
+   "tags": [],
    "added": "2026-11-22"
   },
   {
@@ -1118,46 +1133,30 @@
    "added": "2026-11-22"
   },
   {
-   "cost": "無制限",
    "date": "2026-12-18",
-   "deadline": "2026-12-18 20:00",
-   "format": "2vs2",
-   "name": "第12回らてっぷる杯 無制限",
-   "offline": false,
-   "rule": "ガチエリア",
-   "tags": [],
    "time": "21:00",
-   "url": "https://ikanakama.ink/events/22865",
-   "added": "2026-11-22"
-  },
-  {
-   "cost": "無制限",
-   "date": "2026-12-18",
-   "deadline": "2026-12-18 20:55",
-   "format": "2vs2",
    "name": "🌱第2回たにもとイカップル杯🌱",
-   "offline": false,
+   "format": "2vs2",
    "rule": "ガチエリア",
-   "tags": [],
-   "time": "21:00",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-18 20:55",
    "url": "https://ikanakama.ink/events/22714",
+   "tags": [],
    "added": "2026-11-22"
   },
   {
    "date": "2026-12-18",
-   "time": "22:00",
-   "name": "ワイパー優遇杯コスト11000",
-   "format": "4vs4",
+   "time": "21:00",
+   "name": "第12回らてっぷる杯 無制限",
+   "format": "2vs2",
    "rule": "ガチエリア",
-   "cost": "コスト11000以下",
+   "cost": "無制限",
    "offline": false,
-   "deadline": "2026-12-18 22:00",
-   "url": "https://ikanakama.ink/events/22934",
-   "tags": [
-    "コスト制",
-    "ブキ制限"
-   ],
-   "added": "2026-11-26"
+   "deadline": "2026-12-18 20:00",
+   "url": "https://ikanakama.ink/events/22865",
+   "tags": [],
+   "added": "2026-11-22"
   },
   {
    "date": "2026-12-18",
@@ -1174,6 +1173,22 @@
     "XP帯指定"
    ],
    "added": "2026-11-29"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "22:00",
+   "name": "ワイパー優遇杯コスト11000",
+   "format": "4vs4",
+   "rule": "ガチエリア",
+   "cost": "コスト11000以下",
+   "offline": false,
+   "deadline": "2026-12-18 22:00",
+   "url": "https://ikanakama.ink/events/22934",
+   "tags": [
+    "コスト制",
+    "ブキ制限"
+   ],
+   "added": "2026-11-26"
   },
   {
    "date": "2026-12-19",
@@ -1204,66 +1219,94 @@
    "added": "2026-11-29"
   },
   {
-   "cost": "コスト10500以下",
    "date": "2026-12-19",
-   "deadline": "2026-12-19 20:30",
-   "format": "4vs4",
-   "name": "EMBLEMS-HOPES- #4",
-   "offline": false,
-   "rule": "ナワバリ／ガチエリア／ガチヤグラ／ガチホコ／ガチアサリ",
-   "tags": [
-    "コスト制"
-   ],
    "time": "21:00",
-   "url": "https://ikanakama.ink/events/22868",
-   "added": "2026-11-22"
-  },
-  {
-   "cost": "",
-   "date": "2026-12-19",
-   "deadline": "2026-12-18 23:59",
-   "format": "4vs4",
-   "name": "Queens cup",
-   "offline": false,
-   "rule": "ガチエリア",
-   "tags": [
-    "女性限定"
-   ],
-   "time": "21:00",
-   "url": "https://ikanakama.ink/events/22832",
-   "added": "2026-11-22"
-  },
-  {
-   "cost": "",
-   "date": "2026-12-19",
-   "deadline": "2026-12-18 23:45",
-   "format": "4vs4",
    "name": "「冥」「冥」ナモCUP",
-   "offline": false,
+   "format": "4vs4",
    "rule": "ガチエリア",
+   "cost": "",
+   "offline": false,
+   "deadline": "2026-12-18 23:45",
+   "url": "https://ikanakama.ink/events/22797",
    "tags": [
     "ブキ統一"
    ],
-   "time": "21:00",
-   "url": "https://ikanakama.ink/events/22797",
    "added": "2026-11-22"
   },
   {
-   "cost": "コスト10900以下",
    "date": "2026-12-19",
-   "deadline": "2026-12-19 20:30",
+   "time": "21:00",
+   "name": "EMBLEMS-HOPES- #4",
    "format": "4vs4",
-   "name": "第4回 まなみ杯",
+   "rule": "ナワバリ／ガチエリア／ガチヤグラ／ガチホコ／ガチアサリ",
+   "cost": "コスト10500以下",
    "offline": false,
+   "deadline": "2026-12-19 20:30",
+   "url": "https://ikanakama.ink/events/22868",
+   "tags": [
+    "コスト制"
+   ],
+   "added": "2026-11-22"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "21:00",
+   "name": "Queens cup",
+   "format": "4vs4",
+   "rule": "ガチエリア",
+   "cost": "",
+   "offline": false,
+   "deadline": "2026-12-18 23:59",
+   "url": "https://ikanakama.ink/events/22832",
+   "tags": [
+    "女性限定"
+   ],
+   "added": "2026-11-22"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "21:00",
+   "name": "新英雄杯 冬の陣",
+   "format": "",
    "rule": "",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "",
+   "url": "https://www.instagram.com/reel/Df9mXUwxoTT/",
+   "tags": [],
+   "added": "2026-11-25"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "21:00",
+   "name": "第4回 まなみ杯",
+   "format": "4vs4",
+   "rule": "",
+   "cost": "コスト10900以下",
+   "offline": false,
+   "deadline": "2026-12-19 20:30",
+   "url": "https://ikanakama.ink/events/22314",
    "tags": [
     "コスト制",
     "XP帯指定",
     "ブキ制限"
    ],
-   "time": "21:00",
-   "url": "https://ikanakama.ink/events/22314",
    "added": "2026-11-22"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "21:00",
+   "name": "第6回えっぐぷらんと杯",
+   "format": "4vs4",
+   "rule": "ガチエリア",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-17 21:00",
+   "url": "https://x.com/eggplantchannel/status/2127049992376561820",
+   "tags": [
+    "ブキ制限"
+   ],
+   "added": "2026-12-03"
   },
   {
    "date": "2026-12-19",
@@ -1281,64 +1324,61 @@
    "added": "2026-12-03"
   },
   {
-   "date": "2026-12-20",
-   "time": "21:00",
-   "name": "気まぐれシェフっぷる杯♪",
-   "format": "2vs2",
-   "rule": "ガチエリア",
-   "cost": "無制限",
-   "offline": false,
-   "deadline": "2026-12-20 20:30",
-   "url": "https://ikanakama.ink/events/22960",
-   "tags": [
-    "ブキ制限",
-    "女性限定"
-   ],
-   "added": "2026-11-29"
-  },
-  {
-   "cost": "コスト9100以下",
    "date": "2026-12-19",
-   "deadline": "2026-12-18 00:00",
-   "format": "",
-   "name": "ちゃんうめ杯vol.3",
-   "offline": false,
-   "rule": "ガチエリア",
-   "tags": [
-    "コスト制"
-   ],
    "time": "22:00",
-   "url": "https://ikanakama.ink/events/22881",
-   "added": "2026-11-22"
-  },
-  {
-   "cost": "コスト7800以下",
-   "date": "2026-12-19",
-   "deadline": "2026-12-18 23:00",
-   "format": "3vs3",
    "name": "コスト7800！さあみんなでバトル祭りだー！！",
-   "offline": false,
+   "format": "3vs3",
    "rule": "ガチヤグラ",
+   "cost": "コスト7800以下",
+   "offline": false,
+   "deadline": "2026-12-18 23:00",
+   "url": "https://ikanakama.ink/events/22862",
    "tags": [
     "コスト制"
    ],
-   "time": "22:00",
-   "url": "https://ikanakama.ink/events/22862",
    "added": "2026-11-22"
   },
   {
-   "cost": "コスト7500以下",
    "date": "2026-12-19",
-   "deadline": "2026-12-18 22:00",
-   "format": "4vs4",
-   "name": "第2回ニワトリ杯 7500",
-   "offline": false,
+   "time": "22:00",
+   "name": "ちゃんうめ杯vol.3",
+   "format": "",
    "rule": "ガチエリア",
+   "cost": "コスト9100以下",
+   "offline": false,
+   "deadline": "2026-12-18 00:00",
+   "url": "https://ikanakama.ink/events/22881",
    "tags": [
     "コスト制"
    ],
+   "added": "2026-11-22"
+  },
+  {
+   "date": "2026-12-19",
    "time": "22:00",
+   "name": "ちりこん杯",
+   "format": "3vs3",
+   "rule": "ガチヤグラ",
+   "cost": "コスト7800以下",
+   "offline": false,
+   "deadline": "2026-12-19 21:00",
+   "url": "https://x.com/choco_tima1218/status/2120859004511658347",
+   "tags": [],
+   "added": "2026-11-24"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "22:00",
+   "name": "第2回ニワトリ杯 7500",
+   "format": "4vs4",
+   "rule": "ガチエリア",
+   "cost": "コスト7500以下",
+   "offline": false,
+   "deadline": "2026-12-18 22:00",
    "url": "https://ikanakama.ink/events/22748",
+   "tags": [
+    "コスト制"
+   ],
    "added": "2026-11-22"
   },
   {
@@ -1372,73 +1412,63 @@
    "added": "2026-11-24"
   },
   {
-   "date": "2026-12-19",
-   "time": "22:00",
-   "name": "ちりこん杯",
-   "format": "3vs3",
-   "rule": "ガチヤグラ",
-   "cost": "コスト7800以下",
-   "offline": false,
-   "deadline": "2026-12-19 21:00",
-   "url": "https://x.com/choco_tima1218/status/2120859004511658347",
-   "tags": [],
-   "added": "2026-11-24"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "21:00",
-   "name": "新英雄杯 冬の陣",
-   "format": "",
-   "rule": "",
-   "cost": "無制限",
-   "offline": false,
-   "deadline": "",
-   "url": "https://www.instagram.com/reel/Df9mXUwxoTT/",
-   "tags": [],
-   "added": "2026-11-25"
-  },
-  {
-   "cost": "",
    "date": "2026-12-20",
-   "deadline": "2026-12-20 15:30",
-   "format": "4vs4",
+   "time": "15:45",
    "name": "ランダム武器エリア杯",
-   "offline": false,
+   "format": "4vs4",
    "rule": "ガチエリア",
+   "cost": "",
+   "offline": false,
+   "deadline": "2026-12-20 15:30",
+   "url": "https://ikanakama.ink/events/22788",
    "tags": [
     "ブキランダム"
    ],
-   "time": "15:45",
-   "url": "https://ikanakama.ink/events/22788",
    "added": "2026-11-22"
   },
   {
-   "cost": "無制限",
    "date": "2026-12-20",
-   "deadline": "2026-12-20 20:30",
-   "format": "4vs4",
-   "name": "EMBLEMS #17",
-   "offline": false,
-   "rule": "ナワバリ／ガチエリア／ガチヤグラ／ガチホコ／ガチアサリ",
-   "tags": [],
    "time": "21:00",
+   "name": "EMBLEMS #17",
+   "format": "4vs4",
+   "rule": "ナワバリ／ガチエリア／ガチヤグラ／ガチホコ／ガチアサリ",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-20 20:30",
    "url": "https://ikanakama.ink/events/22867",
+   "tags": [],
    "added": "2026-11-22"
   },
   {
-   "cost": "無制限",
    "date": "2026-12-20",
-   "deadline": "2026-12-20 20:15",
-   "format": "2vs2",
+   "time": "21:00",
    "name": "クリスマスちあっぷる杯！！",
-   "offline": false,
+   "format": "2vs2",
    "rule": "ガチヤグラ",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-20 20:15",
+   "url": "https://ikanakama.ink/events/22640",
    "tags": [
     "男女限定"
    ],
-   "time": "21:00",
-   "url": "https://ikanakama.ink/events/22640",
    "added": "2026-11-22"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "21:00",
+   "name": "気まぐれシェフっぷる杯♪",
+   "format": "2vs2",
+   "rule": "ガチエリア",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-20 20:30",
+   "url": "https://ikanakama.ink/events/22960",
+   "tags": [
+    "ブキ制限",
+    "女性限定"
+   ],
+   "added": "2026-11-29"
   },
   {
    "date": "2026-12-20",
@@ -1456,21 +1486,6 @@
    "added": "2026-12-03"
   },
   {
-   "cost": "コスト11000以下",
-   "date": "2026-12-20",
-   "deadline": "2026-12-20 21:55",
-   "format": "4vs4",
-   "name": "冷笑杯",
-   "offline": false,
-   "rule": "ガチエリア",
-   "tags": [
-    "コスト制"
-   ],
-   "time": "22:00",
-   "url": "https://ikanakama.ink/events/22924",
-   "added": "2026-11-22"
-  },
-  {
    "date": "2026-12-20",
    "time": "22:00",
    "name": "くらっぷる タイマン杯ヤグラ",
@@ -1486,31 +1501,59 @@
    "added": "2026-12-03"
   },
   {
-   "cost": "無制限",
-   "date": "2026-12-21",
-   "deadline": "2026-12-21 21:45",
-   "format": "4vs4",
-   "name": "第7回りるりる杯",
-   "offline": false,
-   "rule": "ガチエリア",
-   "tags": [],
+   "date": "2026-12-20",
    "time": "22:00",
-   "url": "https://ikanakama.ink/events/22475",
-   "added": "2026-11-22"
+   "name": "クローバーCS ヤグラ・ソロ",
+   "format": "4vs4",
+   "rule": "ガチヤグラ",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-20 19:00",
+   "url": "https://ikanakama.ink/events/22980",
+   "tags": [],
+   "added": "2026-12-04"
   },
   {
-   "cost": "コスト10800以下",
-   "date": "2026-12-23",
-   "deadline": "2026-12-23 20:15",
+   "date": "2026-12-20",
+   "time": "22:00",
+   "name": "冷笑杯",
    "format": "4vs4",
-   "name": "ちあっぷる杯ｰコスト10800",
-   "offline": false,
    "rule": "ガチエリア",
+   "cost": "コスト11000以下",
+   "offline": false,
+   "deadline": "2026-12-20 21:55",
+   "url": "https://ikanakama.ink/events/22924",
    "tags": [
     "コスト制"
    ],
+   "added": "2026-11-22"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "22:00",
+   "name": "第7回りるりる杯",
+   "format": "4vs4",
+   "rule": "ガチエリア",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-21 21:45",
+   "url": "https://ikanakama.ink/events/22475",
+   "tags": [],
+   "added": "2026-11-22"
+  },
+  {
+   "date": "2026-12-23",
    "time": "21:00",
+   "name": "ちあっぷる杯ｰコスト10800",
+   "format": "4vs4",
+   "rule": "ガチエリア",
+   "cost": "コスト10800以下",
+   "offline": false,
+   "deadline": "2026-12-23 20:15",
    "url": "https://ikanakama.ink/events/22873",
+   "tags": [
+    "コスト制"
+   ],
    "added": "2026-11-22"
   },
   {
@@ -1531,124 +1574,124 @@
    "added": "2026-11-30"
   },
   {
-   "cost": "",
    "date": "2026-12-24",
-   "deadline": "2026-12-24 20:55",
-   "format": "1vs1",
+   "time": "21:00",
    "name": "クリスマス記念タイマン杯",
-   "offline": false,
+   "format": "1vs1",
    "rule": "ガチヤグラ",
+   "cost": "",
+   "offline": false,
+   "deadline": "2026-12-24 20:55",
+   "url": "https://ikanakama.ink/events/22693",
    "tags": [
     "タイマン"
    ],
-   "time": "21:00",
-   "url": "https://ikanakama.ink/events/22693",
    "added": "2026-11-22"
   },
   {
-   "cost": "無制限",
    "date": "2026-12-24",
-   "deadline": "2026-12-24 20:00",
-   "format": "2vs2",
+   "time": "21:00",
    "name": "第10回2wins杯-sweet night-",
-   "offline": false,
+   "format": "2vs2",
    "rule": "ガチエリア",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-24 20:00",
+   "url": "https://ikanakama.ink/events/22783",
    "tags": [
     "男女限定",
     "ブキ統一"
    ],
-   "time": "21:00",
-   "url": "https://ikanakama.ink/events/22783",
    "added": "2026-11-22"
   },
   {
-   "cost": "無制限",
    "date": "2026-12-25",
-   "deadline": "2026-12-25 20:15",
-   "format": "2vs2",
-   "name": "第2回りちっぷる杯",
-   "offline": false,
-   "rule": "ガチヤグラ",
-   "tags": [],
    "time": "21:00",
+   "name": "第2回りちっぷる杯",
+   "format": "2vs2",
+   "rule": "ガチヤグラ",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-25 20:15",
    "url": "https://ikanakama.ink/events/22814",
+   "tags": [],
    "added": "2026-11-22"
   },
   {
-   "cost": "",
    "date": "2026-12-26",
-   "deadline": "2026-12-25 12:00",
-   "format": "",
+   "time": "13:00",
    "name": "Salmon Party！mini #2",
-   "offline": true,
+   "format": "",
    "rule": "サーモンラン",
+   "cost": "",
+   "offline": true,
+   "deadline": "2026-12-25 12:00",
+   "url": "https://ikanakama.ink/events/22480",
    "tags": [
     "サーモンラン",
     "オフライン"
    ],
-   "time": "13:00",
-   "url": "https://ikanakama.ink/events/22480",
    "added": "2026-11-22"
   },
   {
-   "cost": "コスト10500以下",
    "date": "2026-12-26",
-   "deadline": "2026-12-26 20:30",
-   "format": "4vs4",
-   "name": "EMBLEMS-HOPES- #5",
-   "offline": false,
-   "rule": "ナワバリ／ガチエリア／ガチヤグラ／ガチホコ／ガチアサリ",
-   "tags": [
-    "コスト制"
-   ],
    "time": "21:00",
-   "url": "https://ikanakama.ink/events/22869",
-   "added": "2026-11-22"
-  },
-  {
-   "cost": "",
-   "date": "2026-12-26",
-   "deadline": "2026-12-25 21:00",
-   "format": "4vs4",
    "name": "＜予告＞アサリップル杯 ダブルイカップル メリクリ！",
-   "offline": false,
+   "format": "4vs4",
    "rule": "ガチアサリ",
+   "cost": "",
+   "offline": false,
+   "deadline": "2026-12-25 21:00",
+   "url": "https://ikanakama.ink/events/22622",
    "tags": [
     "男女限定"
    ],
-   "time": "21:00",
-   "url": "https://ikanakama.ink/events/22622",
    "added": "2026-11-22"
   },
   {
-   "cost": "",
    "date": "2026-12-26",
-   "deadline": "2026-12-26 21:50",
+   "time": "21:00",
+   "name": "EMBLEMS-HOPES- #5",
    "format": "4vs4",
-   "name": "星屑ロンリネス杯 #5",
+   "rule": "ナワバリ／ガチエリア／ガチヤグラ／ガチホコ／ガチアサリ",
+   "cost": "コスト10500以下",
    "offline": false,
+   "deadline": "2026-12-26 20:30",
+   "url": "https://ikanakama.ink/events/22869",
+   "tags": [
+    "コスト制"
+   ],
+   "added": "2026-11-22"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "22:00",
+   "name": "星屑ロンリネス杯 #5",
+   "format": "4vs4",
    "rule": "ガチエリア",
+   "cost": "",
+   "offline": false,
+   "deadline": "2026-12-26 21:50",
+   "url": "https://ikanakama.ink/events/22756",
    "tags": [
     "パワー帯指定"
    ],
-   "time": "22:00",
-   "url": "https://ikanakama.ink/events/22756",
    "added": "2026-11-22"
   },
   {
-   "cost": "無制限",
    "date": "2026-12-27",
-   "deadline": "2026-12-20 22:00",
-   "format": "4vs4",
+   "time": "10:00",
    "name": "SplashGo! #14.5 in OSAKA",
-   "offline": true,
+   "format": "4vs4",
    "rule": "ナワバリ",
+   "cost": "無制限",
+   "offline": true,
+   "deadline": "2026-12-20 22:00",
+   "url": "https://ikanakama.ink/events/22493",
    "tags": [
     "オフライン",
     "ナワバリ"
    ],
-   "time": "10:00",
-   "url": "https://ikanakama.ink/events/22493",
    "added": "2026-11-22"
   },
   {
@@ -1668,64 +1711,34 @@
    "added": "2026-12-03"
   },
   {
-   "cost": "コスト9700以下",
    "date": "2026-12-27",
-   "deadline": "2026-12-27 00:00",
-   "format": "",
-   "name": "ちゃんうめ杯vol.4",
-   "offline": false,
-   "rule": "ガチエリア",
-   "tags": [
-    "コスト制"
-   ],
    "time": "22:00",
-   "url": "https://ikanakama.ink/events/22882",
-   "added": "2026-11-22"
-  },
-  {
-   "cost": "コスト5500以下",
-   "date": "2026-12-27",
-   "deadline": "2026-12-27 05:00",
-   "format": "2vs2",
    "name": "クレイジーカップル杯",
-   "offline": false,
+   "format": "2vs2",
    "rule": "ガチヤグラ",
+   "cost": "コスト5500以下",
+   "offline": false,
+   "deadline": "2026-12-27 05:00",
+   "url": "https://ikanakama.ink/events/22608",
    "tags": [
     "コスト制"
    ],
-   "time": "22:00",
-   "url": "https://ikanakama.ink/events/22608",
    "added": "2026-11-22"
   },
   {
-   "date": "2026-12-05",
-   "time": "22:30",
-   "name": "第二回40歳以上最強決定戦",
+   "date": "2026-12-27",
+   "time": "22:00",
+   "name": "ちゃんうめ杯vol.4",
    "format": "",
    "rule": "ガチエリア",
-   "cost": "",
+   "cost": "コスト9700以下",
    "offline": false,
-   "deadline": "2026-12-05 21:30",
-   "url": "https://x.com/manysmiletaikai/status/2125527014727893269",
+   "deadline": "2026-12-27 00:00",
+   "url": "https://ikanakama.ink/events/22882",
    "tags": [
-    "年齢制限"
+    "コスト制"
    ],
-   "added": "2026-12-03"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "21:00",
-   "name": "第6回えっぐぷらんと杯",
-   "format": "4vs4",
-   "rule": "ガチエリア",
-   "cost": "無制限",
-   "offline": false,
-   "deadline": "2026-12-17 21:00",
-   "url": "https://x.com/eggplantchannel/status/2127049992376561820",
-   "tags": [
-    "ブキ制限"
-   ],
-   "added": "2026-12-03"
+   "added": "2026-11-22"
   }
  ]
 }
