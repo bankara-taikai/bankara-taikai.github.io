@@ -1,5 +1,5 @@
 {
- "week": "2026-11-23〜2027-01-01",
+ "week": "2026-11-23〜2027-01-02",
  "events": [
   {
    "date": "2026-11-23",
@@ -569,17 +569,17 @@
    "date": "2026-12-04",
    "time": "23:00",
    "name": "ごにょ杯 コスト制エリア 武器ランダム 11234",
-   "format": "",
-   "rule": "",
-   "cost": "",
+   "format": "4vs4",
+   "rule": "ガチエリア",
+   "cost": "コスト11234以下",
    "offline": false,
    "deadline": "2026-12-04 22:45",
    "url": "https://ikanakama.ink/events/22970",
    "tags": [
-    "ブキランダム"
+    "ブキランダム",
+    "XP帯指定"
    ],
-   "added": "2026-12-03",
-   "recheck": true
+   "added": "2026-12-03"
   },
   {
    "date": "2026-12-05",
@@ -1616,6 +1616,21 @@
    "url": "https://ikanakama.ink/events/22814",
    "tags": [],
    "added": "2026-11-22"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "21:00",
+   "name": "第2回おさるエリア杯 1v1",
+   "format": "1vs1",
+   "rule": "ガチエリア",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-25 20:45",
+   "url": "https://ikanakama.ink/events/22983",
+   "tags": [
+    "タイマン"
+   ],
+   "added": "2026-12-05"
   },
   {
    "date": "2026-12-26",
