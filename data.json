@@ -1486,22 +1486,6 @@
     },
     {
       "date": "2026-12-20",
-      "time": "21:00",
-      "name": "気まぐれシェフっぷる杯♪",
-      "format": "2vs2",
-      "rule": "ガチエリア",
-      "cost": "無制限",
-      "offline": false,
-      "deadline": "2026-12-20 20:30",
-      "url": "https://ikanakama.ink/events/22960",
-      "tags": [
-        "ブキ制限",
-        "女性限定"
-      ],
-      "added": "2026-11-29"
-    },
-    {
-      "date": "2026-12-20",
       "time": "22:00",
       "name": "TWI cup9600",
       "format": "4vs4",
