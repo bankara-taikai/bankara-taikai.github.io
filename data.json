@@ -870,6 +870,22 @@
     },
     {
       "date": "2026-12-11",
+      "time": "21:15",
+      "name": "第18回わっこ杯〜武器被りにご注意〜",
+      "format": "4vs4",
+      "rule": "ガチヤグラ／ガチエリア",
+      "cost": "コスト9200以下",
+      "offline": false,
+      "deadline": "2026-12-11 21:00",
+      "url": "https://ikanakama.ink/events/22956",
+      "tags": [
+        "コスト制",
+        "XP帯指定"
+      ],
+      "added": "2026-12-08"
+    },
+    {
+      "date": "2026-12-11",
       "time": "22:00",
       "name": "第2回 Symphony Cup",
       "format": "4vs4",
