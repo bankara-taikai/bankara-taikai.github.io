@@ -1,5 +1,5 @@
 {
-  "week": "2026-11-23〜2027-01-04",
+  "week": "2026-11-23〜2027-01-05",
   "events": [
     {
       "date": "2026-11-23",
@@ -1530,6 +1530,21 @@
     },
     {
       "date": "2026-12-20",
+      "time": "21:00",
+      "name": "第3回じたみみ杯",
+      "format": "4vs4",
+      "rule": "ナワバリ",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2026-12-20 20:58",
+      "url": "https://ikanakama.ink/events/22999",
+      "tags": [
+        "ナワバリ"
+      ],
+      "added": "2026-12-08"
+    },
+    {
+      "date": "2026-12-20",
       "time": "22:00",
       "name": "TWI cup9600",
       "format": "4vs4",
@@ -1740,21 +1755,6 @@
     {
       "date": "2026-12-26",
       "time": "21:00",
-      "name": "＜予告＞アサリップル杯 ダブルイカップル メリクリ！",
-      "format": "4vs4",
-      "rule": "ガチアサリ",
-      "cost": "",
-      "offline": false,
-      "deadline": "2026-12-25 21:00",
-      "url": "https://ikanakama.ink/events/22622",
-      "tags": [
-        "男女限定"
-      ],
-      "added": "2026-11-22"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:00",
       "name": "第1回 コスト9000大会",
       "format": "",
       "rule": "ガチヤグラ",
@@ -1764,6 +1764,21 @@
       "url": "https://x.com/DoraMochiDora/status/2129583811210121702",
       "tags": [],
       "added": "2026-12-07"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "22:00",
+      "name": "第6回アサリップル杯 ダブルイカップル",
+      "format": "4vs4",
+      "rule": "ガチアサリ",
+      "cost": "",
+      "offline": false,
+      "deadline": "2026-12-23 21:00",
+      "url": "https://ikanakama.ink/events/22622",
+      "tags": [
+        "男女限定"
+      ],
+      "added": "2026-11-22"
     },
     {
       "date": "2026-12-26",
