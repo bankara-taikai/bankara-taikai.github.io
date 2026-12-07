@@ -1738,6 +1738,19 @@
     },
     {
       "date": "2026-12-26",
+      "time": "21:00",
+      "name": "第1回 コスト9000大会",
+      "format": "",
+      "rule": "ガチヤグラ",
+      "cost": "コスト9000以下",
+      "offline": false,
+      "deadline": "",
+      "url": "https://x.com/DoraMochiDora/status/2129583811210121702",
+      "tags": [],
+      "added": "2026-12-07"
+    },
+    {
+      "date": "2026-12-26",
       "time": "22:00",
       "name": "星屑ロンリネス杯 #5",
       "format": "4vs4",
