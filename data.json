@@ -1380,6 +1380,25 @@
     },
     {
       "date": "2026-12-13",
+      "time": "13:00",
+      "name": "おさるの忘年スプラ会",
+      "format": "4vs4",
+      "rule": "ガチエリア",
+      "cost": "",
+      "offline": false,
+      "deadline": "2026-11-30",
+      "url": "https://x.com/Osarusan_game_/status/2122538685795320100",
+      "organizers": [
+        "Osarusan_game_"
+      ],
+      "tags": [
+        "XP帯指定",
+        "ブキランダム"
+      ],
+      "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-13",
       "time": "21:30",
       "name": "ごにょ杯 ナワバリ EXTRA",
       "format": "4vs4",
