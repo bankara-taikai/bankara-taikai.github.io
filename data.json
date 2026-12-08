@@ -1186,24 +1186,6 @@
     },
     {
       "date": "2026-12-12",
-      "time": "21:30",
-      "name": "ごにょ杯 ナワバリ EXTRA",
-      "format": "",
-      "rule": "ナワバリ",
-      "cost": "",
-      "offline": false,
-      "deadline": "2026-12-12 21:00",
-      "url": "https://ikanakama.ink/events/22815",
-      "organizers": [
-        "Nyonyohaidayo"
-      ],
-      "tags": [
-        "ナワバリ"
-      ],
-      "added": "2026-11-22"
-    },
-    {
-      "date": "2026-12-12",
       "time": "22:00",
       "name": "しるべ杯9600",
       "format": "4vs4",
@@ -1373,6 +1355,24 @@
       "url": "https://www.instagram.com/p/Df9LWnEmUFN/",
       "tags": [
         "オフライン"
+      ],
+      "added": "2026-11-22"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "21:30",
+      "name": "ごにょ杯 ナワバリ EXTRA",
+      "format": "4vs4",
+      "rule": "ナワバリ",
+      "cost": "",
+      "offline": false,
+      "deadline": "2026-12-13 20:00",
+      "url": "https://ikanakama.ink/events/22996",
+      "organizers": [
+        "Nyonyohaidayo"
+      ],
+      "tags": [
+        "ナワバリ"
       ],
       "added": "2026-11-22"
     },
