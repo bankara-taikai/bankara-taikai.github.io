@@ -1043,25 +1043,6 @@
       "added": "2026-11-22"
     },
     {
-      "date": "2026-12-11",
-      "time": "22:00",
-      "name": "第9回+α杯【前シーズンコスト9800】",
-      "format": "4vs4",
-      "rule": "ガチエリア",
-      "cost": "コスト9800以下",
-      "offline": false,
-      "deadline": "2026-12-08 00:00",
-      "url": "https://ikanakama.ink/events/22965",
-      "organizers": [
-        "Plus_Alpha_hai"
-      ],
-      "tags": [
-        "コスト制",
-        "XP帯指定"
-      ],
-      "added": "2026-12-01"
-    },
-    {
       "date": "2026-12-12",
       "time": "13:00",
       "name": "2人1組ペア大会（初心者歓迎）",
