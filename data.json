@@ -1167,6 +1167,26 @@
     },
     {
       "date": "2026-12-12",
+      "time": "21:00",
+      "name": "路地裏杯",
+      "format": "4vs4",
+      "rule": "ガチエリア",
+      "cost": "コスト13以下（独自ポイント制）",
+      "offline": false,
+      "deadline": "2026-11-11",
+      "url": "https://x.com/_Neetnina/status/2109222567232020886",
+      "organizers": [
+        "_Neetnina"
+      ],
+      "tags": [
+        "コスト制",
+        "ブキ制限",
+        "配信者限定"
+      ],
+      "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-12",
       "time": "22:00",
       "name": "しるべ杯9600",
       "format": "4vs4",
