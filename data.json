@@ -785,21 +785,6 @@
     {
       "date": "2026-12-05",
       "time": "22:00",
-      "name": "第2回じみー生誕祭",
-      "format": "4vs4",
-      "rule": "ガチエリア",
-      "cost": "コスト11800以下",
-      "offline": false,
-      "deadline": "2026-12-05 21:45",
-      "url": "https://ikanakama.ink/events/22835",
-      "tags": [
-        "コスト制"
-      ],
-      "added": "2026-11-22"
-    },
-    {
-      "date": "2026-12-05",
-      "time": "22:00",
       "name": "第4回ひとけた杯",
       "format": "4vs4",
       "rule": "ガチエリア",
