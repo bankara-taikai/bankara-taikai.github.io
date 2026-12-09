@@ -1022,41 +1022,22 @@
     },
     {
       "date": "2026-12-10",
-      "time": "22:00",
-      "name": "ごにょ杯 武器ランダム エリア",
-      "format": "",
+      "time": "22:30",
+      "name": "コスト制武器ランダムごにょっぷる 5500",
+      "format": "2vs2",
       "rule": "ガチエリア",
-      "cost": "",
+      "cost": "コスト5500以下",
       "offline": false,
-      "deadline": "2026-12-10 21:45",
-      "url": "https://ikanakama.ink/events/23007",
+      "deadline": "",
+      "url": "https://ikanakama.ink/events/23022",
       "organizers": [
         "Nyonyohaidayo"
       ],
       "tags": [
+        "コスト制",
         "ブキランダム"
       ],
-      "added": "2026-12-08",
-      "recheck": true
-    },
-    {
-      "date": "2026-12-10",
-      "time": "22:00",
-      "name": "ごにょ杯 武器ランダム ナワバリ",
-      "format": "",
-      "rule": "ナワバリ",
-      "cost": "",
-      "offline": false,
-      "deadline": "2026-12-10 21:45",
-      "url": "https://ikanakama.ink/events/23014",
-      "organizers": [
-        "Nyonyohaidayo"
-      ],
-      "tags": [
-        "ブキランダム"
-      ],
-      "added": "2026-12-09",
-      "recheck": true
+      "added": "2026-12-10"
     },
     {
       "date": "2026-12-11",
