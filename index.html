@@ -450,7 +450,7 @@
       </section>
 
       <footer>
-        <p>掲載データはバンカラ大会通信が収集・確認したものです（2026年11月24日時点）。締切や内容は変更される場合があるため、参加前に各大会の詳細ページで最新情報を確認してください。</p>
+        <p>掲載データはバンカラ大会通信が収集・確認したものです<span id="footerDate"></span>。締切や内容は変更される場合があるため、参加前に各大会の詳細ページで最新情報を確認してください。</p>
         <p>出典：イカナカマ／各大会のInstagram告知</p>
       </footer>
     </div>
@@ -1050,6 +1050,19 @@
       updateBackToTop();
 
       // 大会データは同階層の data.json から読み込む。読み込み完了後に初期化・描画する
+      // フッターの「時点」表記は、読み込んだ大会データの登録日（added）の最大値から決める。
+      // 読み込み失敗時や登録日が無い場合は、括弧書き自体を表示しない
+      function updateFooterDate() {
+        var maxAdded = "";
+        EVENTS.forEach(function (ev) {
+          if (ev.added && ev.added > maxAdded) maxAdded = ev.added;
+        });
+        var el = document.getElementById("footerDate");
+        if (!el || !maxAdded) return;
+        var d = new Date(maxAdded + "T00:00:00");
+        if (isNaN(d.getTime())) return;
+        el.textContent = "（" + d.getFullYear() + "年" + (d.getMonth() + 1) + "月" + d.getDate() + "日時点）";
+      }
       function initWithData() {
         buildChips();
         // URL絞り込み表示のときは、絞り込みUIを畳んだ状態で開く
@@ -1069,6 +1082,7 @@
           if (!data || !Array.isArray(data.events)) throw new Error("invalid data");
           EVENTS = data.events;
           if (typeof data.week === "string") DATA_WEEK = data.week;
+          updateFooterDate();
           initWithData();
         })
         .catch(function () { showLoadError(); });
