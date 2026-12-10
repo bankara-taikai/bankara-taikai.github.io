@@ -1559,6 +1559,25 @@
    "added": "2026-11-26"
   },
   {
+   "date": "2026-12-18",
+   "time": "23:00",
+   "name": "ほわほわかっぷ#4",
+   "format": "4vs4",
+   "rule": "ガチエリア",
+   "cost": "コスト9600未満",
+   "offline": false,
+   "deadline": "",
+   "url": "https://x.com/howahowacup/status/2120111958146130287",
+   "organizers": [
+    "howahowacup"
+   ],
+   "tags": [
+    "ブキ制限",
+    "XP帯指定"
+   ],
+   "added": "2026-12-10"
+  },
+  {
    "date": "2026-12-19",
    "time": "13:00",
    "name": "第一回よつまる杯",
