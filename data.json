@@ -1452,6 +1452,25 @@
       "added": "2026-11-22"
     },
     {
+      "date": "2026-12-14",
+      "time": "22:00",
+      "name": "ゆっぷる5550",
+      "format": "2vs2",
+      "rule": "ガチエリア",
+      "cost": "コスト5550以下",
+      "offline": false,
+      "deadline": "2026-12-14 22:00",
+      "url": "https://ikanakama.ink/events/23023",
+      "organizers": [
+        "gonyoanan"
+      ],
+      "tags": [
+        "コスト制",
+        "XP帯指定"
+      ],
+      "added": "2026-12-10"
+    },
+    {
       "date": "2026-12-16",
       "time": "21:00",
       "name": "あいざっくランダムイカップル2.5",
