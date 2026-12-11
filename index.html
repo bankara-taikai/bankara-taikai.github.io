@@ -452,6 +452,7 @@
       <footer>
         <p>掲載データはバンカラ大会通信が収集・確認したものです<span id="footerDate"></span>。締切や内容は変更される場合があるため、参加前に各大会の詳細ページで最新情報を確認してください。</p>
         <p>出典：イカナカマ／各大会のInstagram告知</p>
+        <p>アクセス解析のためCloudflare Web Analyticsを使用しています（Cookieは使用しません）。</p>
       </footer>
     </div>
 
@@ -1087,5 +1088,16 @@
         })
         .catch(function () { showLoadError(); });
     </script>
+    <!-- Cloudflare Web Analytics（本番ホストでの表示時のみ読み込む） -->
+    <script>
+      if (window.location.hostname === "bankara-taikai.github.io") {
+        var cfBeacon = document.createElement("script");
+        cfBeacon.type = "module";
+        cfBeacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
+        cfBeacon.setAttribute("data-cf-beacon", '{"token": "6cec338f58004e0ca982cecab3849540"}');
+        document.body.appendChild(cfBeacon);
+      }
+    </script>
+    <!-- End Cloudflare Web Analytics -->
   </body>
 </html>
