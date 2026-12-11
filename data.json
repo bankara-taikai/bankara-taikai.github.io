@@ -1,5 +1,5 @@
 {
- "week": "2026-11-23〜2027-01-08",
+ "week": "2026-11-23〜2027-01-09",
  "events": [
   {
    "date": "2026-11-23",
@@ -1112,6 +1112,25 @@
    ],
    "tags": [],
    "added": "2026-11-26"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "19:00",
+   "name": "第2回 そらっぷる ～コスト4500編～",
+   "format": "2vs2",
+   "rule": "ガチエリア",
+   "cost": "コスト4500以下",
+   "offline": false,
+   "deadline": "",
+   "url": "https://ikanakama.ink/events/23026",
+   "organizers": [
+    "Sky_sora_leader"
+   ],
+   "tags": [
+    "コスト制",
+    "ブキ制限"
+   ],
+   "added": "2026-12-12"
   },
   {
    "date": "2026-12-12",
@@ -2413,6 +2432,24 @@
     "XP帯指定"
    ],
    "added": "2026-12-11"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "21:00",
+   "name": "第七回龍鱗杯",
+   "format": "4vs4",
+   "rule": "ガチホコ",
+   "cost": "コスト10000以下",
+   "offline": false,
+   "deadline": "2027-01-09 20:00",
+   "url": "https://ikanakama.ink/events/22853",
+   "organizers": [
+    "ryurin_high"
+   ],
+   "tags": [
+    "コスト制"
+   ],
+   "added": "2026-12-12"
   }
  ]
 }
