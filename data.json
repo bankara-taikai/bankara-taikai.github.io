@@ -1099,6 +1099,24 @@
   },
   {
    "date": "2026-12-12",
+   "time": "01:15",
+   "name": "突発深夜ふわっぷる無制限",
+   "format": "2vs2",
+   "rule": "ガチエリア",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2026-12-12 01:10",
+   "url": "https://ikanakama.ink/events/23027",
+   "organizers": [
+    "3lxyq"
+   ],
+   "tags": [
+    "ブキ制限"
+   ],
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
    "time": "13:00",
    "name": "2人1組ペア大会（初心者歓迎）",
    "format": "2vs2",
