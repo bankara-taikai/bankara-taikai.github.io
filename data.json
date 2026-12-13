@@ -1,5 +1,5 @@
 {
-  "week": "2026-11-23〜2027-01-10",
+  "week": "2026-11-23〜2027-01-11",
   "events": [
     {
       "date": "2026-11-23",
@@ -1352,6 +1352,25 @@
     },
     {
       "date": "2026-12-13",
+      "time": "13:00",
+      "name": "おさるの忘年スプラ会",
+      "format": "4vs4",
+      "rule": "ガチエリア",
+      "cost": "",
+      "offline": false,
+      "deadline": "2026-11-30",
+      "url": "https://x.com/Osarusan_game_/status/2122538685795320100",
+      "organizers": [
+        "Osarusan_game_"
+      ],
+      "tags": [
+        "XP帯指定",
+        "ブキランダム"
+      ],
+      "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-13",
       "time": "14:30",
       "name": "いかてらす #4 ナワバリバトル",
       "format": "4vs4",
@@ -1420,6 +1439,24 @@
     },
     {
       "date": "2026-12-13",
+      "time": "21:30",
+      "name": "ごにょ杯 ナワバリ EXTRA",
+      "format": "4vs4",
+      "rule": "ナワバリ",
+      "cost": "",
+      "offline": false,
+      "deadline": "2026-12-13 20:00",
+      "url": "https://ikanakama.ink/events/22996",
+      "organizers": [
+        "Nyonyohaidayo"
+      ],
+      "tags": [
+        "ナワバリ"
+      ],
+      "added": "2026-11-22"
+    },
+    {
+      "date": "2026-12-13",
       "time": "22:00",
       "name": "第3回くらっぷる 5300",
       "format": "2vs2",
@@ -1448,43 +1485,6 @@
       "url": "https://www.instagram.com/p/Df9LWnEmUFN/",
       "tags": [
         "オフライン"
-      ],
-      "added": "2026-11-22"
-    },
-    {
-      "date": "2026-12-13",
-      "time": "13:00",
-      "name": "おさるの忘年スプラ会",
-      "format": "4vs4",
-      "rule": "ガチエリア",
-      "cost": "",
-      "offline": false,
-      "deadline": "2026-11-30",
-      "url": "https://x.com/Osarusan_game_/status/2122538685795320100",
-      "organizers": [
-        "Osarusan_game_"
-      ],
-      "tags": [
-        "XP帯指定",
-        "ブキランダム"
-      ],
-      "added": "2026-12-09"
-    },
-    {
-      "date": "2026-12-13",
-      "time": "21:30",
-      "name": "ごにょ杯 ナワバリ EXTRA",
-      "format": "4vs4",
-      "rule": "ナワバリ",
-      "cost": "",
-      "offline": false,
-      "deadline": "2026-12-13 20:00",
-      "url": "https://ikanakama.ink/events/22996",
-      "organizers": [
-        "Nyonyohaidayo"
-      ],
-      "tags": [
-        "ナワバリ"
       ],
       "added": "2026-11-22"
     },
@@ -1540,6 +1540,25 @@
       ],
       "tags": [],
       "added": "2026-12-11"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "21:30",
+      "name": "突発にゃんにゃっぷる",
+      "format": "2vs2",
+      "rule": "ガチエリア",
+      "cost": "コスト5700以下",
+      "offline": false,
+      "deadline": "2026-12-15 21:30",
+      "url": "https://ikanakama.ink/events/23038",
+      "organizers": [
+        "uscmg_"
+      ],
+      "tags": [
+        "XP帯指定",
+        "ブキ制限"
+      ],
+      "added": "2026-12-14"
     },
     {
       "date": "2026-12-16",
@@ -2485,6 +2504,25 @@
       ],
       "tags": [],
       "added": "2026-12-13"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "22:00",
+      "name": "特殊ルールてり杯 12000 スプスピ優遇杯",
+      "format": "4vs4",
+      "rule": "ガチエリア",
+      "cost": "コスト12000以下",
+      "offline": false,
+      "deadline": "2027-01-10 21:00",
+      "url": "https://ikanakama.ink/events/23036",
+      "organizers": [
+        "teri_tama3"
+      ],
+      "tags": [
+        "XP帯指定",
+        "ブキ制限"
+      ],
+      "added": "2026-12-14"
     }
   ]
 }
