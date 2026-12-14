@@ -1,5 +1,5 @@
 {
-  "week": "2026-11-23〜2027-01-11",
+  "week": "2026-11-23〜2027-01-12",
   "events": [
     {
       "date": "2026-11-23",
@@ -1614,6 +1614,22 @@
       "added": "2026-12-06"
     },
     {
+      "date": "2026-12-17",
+      "time": "21:00",
+      "name": "第6回 カク杯 ナワバリ",
+      "format": "4vs4",
+      "rule": "ナワバリ",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2026-12-17 20:45",
+      "url": "https://ikanakama.ink/events/21903",
+      "organizers": [
+        "zetp26"
+      ],
+      "tags": [],
+      "added": "2026-12-15"
+    },
+    {
       "date": "2026-12-18",
       "time": "21:00",
       "name": "TERRITOLISM【Snowfall】#15",
@@ -2163,6 +2179,21 @@
     },
     {
       "date": "2026-12-23",
+      "time": "21:00",
+      "name": "クリスマスランダム杯",
+      "format": "",
+      "rule": "ナワバリ",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2026-12-21 21:00",
+      "url": "https://www.instagram.com/reel/Dg7dlanxItP/",
+      "tags": [
+        "ブキランダム"
+      ],
+      "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-23",
       "time": "21:30",
       "name": "#23 れんれん杯Twins コスト4850",
       "format": "2vs2",
@@ -2581,10 +2612,10 @@
     {
       "date": "2027-01-10",
       "time": "22:00",
-      "name": "特殊ルールてり杯 12000 スプスピ優遇杯",
+      "name": "特殊ルールてり杯 11500 スプスピ優遇杯",
       "format": "4vs4",
       "rule": "ガチエリア",
-      "cost": "コスト12000以下",
+      "cost": "コスト11500以下",
       "offline": false,
       "deadline": "2027-01-10 21:00",
       "url": "https://ikanakama.ink/events/23036",
