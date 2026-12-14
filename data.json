@@ -569,6 +569,21 @@
     },
     {
       "date": "2026-12-03",
+      "time": "",
+      "name": "AIM KING CUP",
+      "format": "",
+      "rule": "ナワバリ",
+      "cost": "",
+      "offline": false,
+      "deadline": "",
+      "url": "https://www.instagram.com/p/DgJz4diRgld/",
+      "tags": [
+        "ナワバリ"
+      ],
+      "added": "2026-11-26"
+    },
+    {
+      "date": "2026-12-03",
       "time": "22:00",
       "name": "突発エリア11400",
       "format": "4vs4",
@@ -584,21 +599,6 @@
         "ブキ制限"
       ],
       "added": "2026-12-02"
-    },
-    {
-      "date": "2026-12-03",
-      "time": "",
-      "name": "AIM KING CUP",
-      "format": "",
-      "rule": "ナワバリ",
-      "cost": "",
-      "offline": false,
-      "deadline": "",
-      "url": "https://www.instagram.com/p/DgJz4diRgld/",
-      "tags": [
-        "ナワバリ"
-      ],
-      "added": "2026-11-26"
     },
     {
       "date": "2026-12-04",
@@ -637,6 +637,22 @@
         "XP帯指定"
       ],
       "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-05",
+      "time": "",
+      "name": "ギャモ杯U-80",
+      "format": "4vs4",
+      "rule": "ガチヤグラ",
+      "cost": "コスト8000以下",
+      "offline": false,
+      "deadline": "2026-11-30",
+      "url": "https://x.com/supa_ao0305/status/2125086746560065712",
+      "organizers": [
+        "supa_ao0305"
+      ],
+      "tags": [],
+      "added": "2026-11-24"
     },
     {
       "date": "2026-12-05",
@@ -801,22 +817,6 @@
         "年齢制限"
       ],
       "added": "2026-12-03"
-    },
-    {
-      "date": "2026-12-05",
-      "time": "",
-      "name": "ギャモ杯U-80",
-      "format": "4vs4",
-      "rule": "ガチヤグラ",
-      "cost": "コスト8000以下",
-      "offline": false,
-      "deadline": "2026-11-30",
-      "url": "https://x.com/supa_ao0305/status/2125086746560065712",
-      "organizers": [
-        "supa_ao0305"
-      ],
-      "tags": [],
-      "added": "2026-11-24"
     },
     {
       "date": "2026-12-06",
@@ -1352,6 +1352,21 @@
     },
     {
       "date": "2026-12-13",
+      "time": "",
+      "name": "寿都町クリスマス大会",
+      "format": "",
+      "rule": "",
+      "cost": "",
+      "offline": true,
+      "deadline": "2026-11-27",
+      "url": "https://www.instagram.com/p/Df9LWnEmUFN/",
+      "tags": [
+        "オフライン"
+      ],
+      "added": "2026-11-22"
+    },
+    {
+      "date": "2026-12-13",
       "time": "13:00",
       "name": "おさるの忘年スプラ会",
       "format": "4vs4",
@@ -1474,21 +1489,6 @@
       "added": "2026-11-26"
     },
     {
-      "date": "2026-12-13",
-      "time": "",
-      "name": "寿都町クリスマス大会",
-      "format": "",
-      "rule": "",
-      "cost": "",
-      "offline": true,
-      "deadline": "2026-11-27",
-      "url": "https://www.instagram.com/p/Df9LWnEmUFN/",
-      "tags": [
-        "オフライン"
-      ],
-      "added": "2026-11-22"
-    },
-    {
       "date": "2026-12-14",
       "time": "00:00",
       "name": "突発深夜ふわっぷる杯",
@@ -1524,6 +1524,43 @@
         "XP帯指定"
       ],
       "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-14",
+      "time": "22:30",
+      "name": "ごにょ杯 コスト制 トリオ8666",
+      "format": "3vs3",
+      "rule": "ガチエリア",
+      "cost": "コスト8666以下",
+      "offline": false,
+      "deadline": "2026-12-14 22:15",
+      "url": "https://ikanakama.ink/events/23041",
+      "organizers": [
+        "Nyonyohaidayo"
+      ],
+      "tags": [
+        "ブキランダム",
+        "XP帯指定"
+      ],
+      "added": "2026-12-14"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "00:00",
+      "name": "突発深夜ふわっぷる杯",
+      "format": "2vs2",
+      "rule": "ガチエリア",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2026-12-15 00:00",
+      "url": "https://ikanakama.ink/events/23043",
+      "organizers": [
+        "3lxyq"
+      ],
+      "tags": [
+        "ブキ制限"
+      ],
+      "added": "2026-12-14"
     },
     {
       "date": "2026-12-15",
@@ -2471,6 +2508,24 @@
       "added": "2026-12-11"
     },
     {
+      "date": "2027-01-08",
+      "time": "21:30",
+      "name": "スペシャル優遇ふわっぷる杯",
+      "format": "2vs2",
+      "rule": "ガチエリア",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2027-01-08 21:15",
+      "url": "https://ikanakama.ink/events/23042",
+      "organizers": [
+        "3lxyq"
+      ],
+      "tags": [
+        "ブキ制限"
+      ],
+      "added": "2026-12-14"
+    },
+    {
       "date": "2027-01-09",
       "time": "21:00",
       "name": "第七回龍鱗杯",
@@ -2487,6 +2542,24 @@
         "コスト制"
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "22:00",
+      "name": "第3回ニワトリ杯 8000",
+      "format": "4vs4",
+      "rule": "ガチエリア",
+      "cost": "コスト8000以下",
+      "offline": false,
+      "deadline": "2027-01-08 22:00",
+      "url": "https://ikanakama.ink/events/23039",
+      "organizers": [
+        "rinoko_ume"
+      ],
+      "tags": [
+        "XP帯指定"
+      ],
+      "added": "2026-12-14"
     },
     {
       "date": "2027-01-10",
