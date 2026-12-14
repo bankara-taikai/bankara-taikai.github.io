@@ -1968,24 +1968,6 @@
     },
     {
       "date": "2026-12-20",
-      "time": "15:45",
-      "name": "ランダム武器エリア杯",
-      "format": "4vs4",
-      "rule": "ガチエリア",
-      "cost": "",
-      "offline": false,
-      "deadline": "2026-12-20 15:30",
-      "url": "https://ikanakama.ink/events/22788",
-      "organizers": [
-        "i1pmgl"
-      ],
-      "tags": [
-        "ブキランダム"
-      ],
-      "added": "2026-11-22"
-    },
-    {
-      "date": "2026-12-20",
       "time": "21:00",
       "name": "EMBLEMS #17",
       "format": "4vs4",
