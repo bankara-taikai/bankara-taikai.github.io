@@ -2518,6 +2518,21 @@
    "added": "2026-12-04"
   },
   {
+   "date": "2027-01-01",
+   "time": "22:00",
+   "name": "新年初めの無印×亜種限定イカップル杯！",
+   "format": "2vs2",
+   "rule": "ガチヤグラ",
+   "cost": "無制限",
+   "offline": false,
+   "deadline": "2027-01-01 21:45",
+   "url": "https://ikanakama.ink/events/23048",
+   "tags": [
+    "ブキ制限"
+   ],
+   "added": "2026-12-16"
+  },
+  {
    "date": "2027-01-08",
    "time": "21:00",
    "name": "TERRITOLISM【Snowfall】#17",
