@@ -1,5 +1,5 @@
 {
-  "week": "2026-11-23〜2027-01-13",
+  "week": "2026-11-23〜2027-01-14",
   "events": [
     {
       "date": "2026-11-23",
@@ -2143,6 +2143,22 @@
     },
     {
       "date": "2026-12-21",
+      "time": "21:00",
+      "name": "第一回暁杯",
+      "format": "4vs4",
+      "rule": "ガチエリア",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2026-12-21 21:55",
+      "url": "https://ikanakama.ink/events/23051",
+      "organizers": [
+        "MaoMiya_spl"
+      ],
+      "tags": [],
+      "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-21",
       "time": "22:00",
       "name": "第7回りるりる杯",
       "format": "4vs4",
@@ -2607,6 +2623,24 @@
         "コスト制"
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "21:00",
+      "name": "Aki's cup【第7回】~12000~",
+      "format": "4vs4",
+      "rule": "ガチエリア",
+      "cost": "コスト12000以下",
+      "offline": false,
+      "deadline": "2027-01-09 20:50",
+      "url": "https://ikanakama.ink/events/23050",
+      "organizers": [
+        "Akittary702"
+      ],
+      "tags": [
+        "XP帯指定"
+      ],
+      "added": "2026-12-17"
     },
     {
       "date": "2027-01-09",
