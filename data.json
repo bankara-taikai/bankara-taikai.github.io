@@ -2749,6 +2749,24 @@
       ],
       "tags": [],
       "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "21:00",
+      "name": "第3回 そらっぷる 〜コスト無制限編〜",
+      "format": "2vs2",
+      "rule": "ガチエリア",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2026-12-17 20:45",
+      "url": "https://ikanakama.ink/events/23055",
+      "organizers": [
+        "Sky_sora_leader"
+      ],
+      "tags": [
+        "ブキ制限"
+      ],
+      "added": "2026-12-17"
     }
   ]
 }
