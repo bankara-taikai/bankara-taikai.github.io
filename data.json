@@ -1,5 +1,5 @@
 {
-  "week": "2026-11-23〜2027-01-14",
+  "week": "2026-11-23〜2027-01-15",
   "events": [
     {
       "date": "2026-11-23",
@@ -2767,6 +2767,44 @@
         "ブキ制限"
       ],
       "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "22:00",
+      "name": "りにゃんず杯#4",
+      "format": "2vs2",
+      "rule": "ガチエリア",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2026-12-26 21:50",
+      "url": "https://ikanakama.ink/events/23057",
+      "organizers": [
+        "0_0xxo",
+        "__xnmq"
+      ],
+      "tags": [
+        "ブキ制限"
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2027-01-15",
+      "time": "21:00",
+      "name": "TERRITOLISM【Snowfall】#18",
+      "format": "4vs4",
+      "rule": "ナワバリ",
+      "cost": "",
+      "offline": false,
+      "deadline": "2027-01-15 20:00",
+      "url": "https://ikanakama.ink/events/22990",
+      "organizers": [
+        "territolism_01"
+      ],
+      "tags": [
+        "ナワバリ",
+        "XP帯指定"
+      ],
+      "added": "2026-12-18"
     }
   ]
 }
