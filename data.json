@@ -2733,6 +2733,22 @@
         "ブキ制限"
       ],
       "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "22:00",
+      "name": "突発たにっぷる予行練習",
+      "format": "2vs2",
+      "rule": "",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2026-12-17 21:59",
+      "url": "https://ikanakama.ink/events/23056",
+      "organizers": [
+        "sxxuv_"
+      ],
+      "tags": [],
+      "added": "2026-12-17"
     }
   ]
 }
