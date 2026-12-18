@@ -1,5 +1,5 @@
 {
-  "week": "2026-11-23〜2027-01-15",
+  "week": "2026-11-23〜2027-01-16",
   "events": [
     {
       "date": "2026-11-23",
@@ -2820,6 +2820,42 @@
         "XP帯指定"
       ],
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-21",
+      "time": "21:00",
+      "name": "第六回ひめまる杯",
+      "format": "4vs4",
+      "rule": "ガチエリア",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2026-12-21 20:55",
+      "url": "https://ikanakama.ink/events/23063",
+      "organizers": [
+        "hi_oxo_z"
+      ],
+      "tags": [],
+      "added": "2026-12-19"
+    },
+    {
+      "date": "2027-01-16",
+      "time": "21:00",
+      "name": "仮予定　イナズマ杯",
+      "format": "2vs2",
+      "rule": "ガチエリア",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "",
+      "url": "https://ikanakama.ink/events/23009",
+      "organizers": [
+        "shun_tssk",
+        "ryou_spl_9696"
+      ],
+      "tags": [
+        "ブキ制限"
+      ],
+      "added": "2026-12-19",
+      "recheck": true
     }
   ]
 }
