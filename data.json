@@ -2856,6 +2856,24 @@
       ],
       "added": "2026-12-19",
       "recheck": true
+    },
+    {
+      "date": "2026-12-19",
+      "time": "01:30",
+      "name": "深夜突発ひめまる杯",
+      "format": "2vs2",
+      "rule": "ガチエリア",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2026-12-19 01:30",
+      "url": "https://ikanakama.ink/events/23064",
+      "organizers": [
+        "hi_oxo_z"
+      ],
+      "tags": [
+        "ブキ制限"
+      ],
+      "added": "2026-12-19"
     }
   ]
 }
