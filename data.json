@@ -2805,6 +2805,21 @@
         "XP帯指定"
       ],
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "22:00",
+      "name": "もちっぷる杯",
+      "format": "4vs4",
+      "rule": "ガチエリア",
+      "cost": "コスト10500以下",
+      "offline": false,
+      "deadline": "2026-12-25 21:30",
+      "url": "https://ikanakama.ink/events/23062",
+      "tags": [
+        "XP帯指定"
+      ],
+      "added": "2026-12-18"
     }
   ]
 }
