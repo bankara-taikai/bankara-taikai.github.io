@@ -2897,9 +2897,9 @@
       "date": "2026-12-20",
       "time": "18:00",
       "name": "突発タイマンたそ杯",
-      "format": "",
-      "rule": "",
-      "cost": "",
+      "format": "1vs1",
+      "rule": "ガチエリア",
+      "cost": "無制限",
       "offline": false,
       "deadline": "2026-12-20 11:00",
       "url": "https://ikanakama.ink/events/23072",
@@ -2909,8 +2909,7 @@
       "tags": [
         "タイマン"
       ],
-      "added": "2026-12-20",
-      "recheck": true
+      "added": "2026-12-20"
     },
     {
       "date": "2026-12-27",
