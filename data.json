@@ -1813,24 +1813,6 @@
     {
       "date": "2026-12-19",
       "time": "21:00",
-      "name": "EMBLEMS-HOPES- #4",
-      "format": "4vs4",
-      "rule": "ナワバリ／ガチエリア／ガチヤグラ／ガチホコ／ガチアサリ",
-      "cost": "コスト10500以下",
-      "offline": false,
-      "deadline": "2026-12-19 20:30",
-      "url": "https://ikanakama.ink/events/22868",
-      "organizers": [
-        "akatsuki_plan"
-      ],
-      "tags": [
-        "コスト制"
-      ],
-      "added": "2026-11-22"
-    },
-    {
-      "date": "2026-12-19",
-      "time": "21:00",
       "name": "Queens cup",
       "format": "4vs4",
       "rule": "ガチエリア",
