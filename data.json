@@ -2874,6 +2874,42 @@
         "ブキ制限"
       ],
       "added": "2026-12-19"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "00:00",
+      "name": "突発深夜ふわっぷる杯.4",
+      "format": "2vs2",
+      "rule": "ガチエリア",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2026-12-19 23:55",
+      "url": "https://ikanakama.ink/events/23069",
+      "organizers": [
+        "3lxyq"
+      ],
+      "tags": [
+        "ブキ制限"
+      ],
+      "added": "2026-12-19"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "21:15",
+      "name": "第19回わっこ杯〜武器ランダム〜",
+      "format": "4vs4",
+      "rule": "ガチヤグラ／ガチエリア",
+      "cost": "コスト9200以下／無制限（部門別）",
+      "offline": false,
+      "deadline": "2026-12-28 21:00",
+      "url": "https://ikanakama.ink/events/23071",
+      "organizers": [
+        "wakkohai"
+      ],
+      "tags": [
+        "ブキランダム"
+      ],
+      "added": "2026-12-19"
     }
   ]
 }
