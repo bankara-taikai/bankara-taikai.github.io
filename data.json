@@ -1,5 +1,5 @@
 {
-  "week": "2026-11-23〜2027-01-16",
+  "week": "2026-11-23〜2027-01-17",
   "events": [
     {
       "date": "2026-11-23",
@@ -2892,6 +2892,41 @@
         "ブキランダム"
       ],
       "added": "2026-12-19"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "18:00",
+      "name": "突発タイマンたそ杯",
+      "format": "",
+      "rule": "",
+      "cost": "",
+      "offline": false,
+      "deadline": "2026-12-20 11:00",
+      "url": "https://ikanakama.ink/events/23072",
+      "organizers": [
+        "MaoMiya_spl"
+      ],
+      "tags": [
+        "タイマン"
+      ],
+      "added": "2026-12-20",
+      "recheck": true
+    },
+    {
+      "date": "2026-12-27",
+      "time": "21:00",
+      "name": "スシドラフト杯#2",
+      "format": "4vs4",
+      "rule": "ガチエリア／ガチヤグラ",
+      "cost": "",
+      "offline": false,
+      "deadline": "2026-12-27 20:45",
+      "url": "https://ikanakama.ink/events/21479",
+      "tags": [
+        "XP帯指定",
+        "ブキ制限"
+      ],
+      "added": "2026-12-20"
     }
   ]
 }
