@@ -2059,24 +2059,6 @@
     {
       "date": "2026-12-20",
       "time": "22:00",
-      "name": "TWI cup9600",
-      "format": "4vs4",
-      "rule": "ガチエリア",
-      "cost": "コスト9600以下",
-      "offline": false,
-      "deadline": "2026-12-19 21:00",
-      "url": "https://ikanakama.ink/events/22978",
-      "organizers": [
-        "TWIcup01"
-      ],
-      "tags": [
-        "XP帯指定"
-      ],
-      "added": "2026-12-03"
-    },
-    {
-      "date": "2026-12-20",
-      "time": "22:00",
       "name": "くらっぷる タイマン杯ヤグラ",
       "format": "1vs1",
       "rule": "ガチヤグラ",
