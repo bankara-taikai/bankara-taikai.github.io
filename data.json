@@ -2077,22 +2077,6 @@
     {
       "date": "2026-12-20",
       "time": "22:00",
-      "name": "クローバーCS ヤグラ・ソロ",
-      "format": "4vs4",
-      "rule": "ガチヤグラ",
-      "cost": "無制限",
-      "offline": false,
-      "deadline": "2026-12-20 19:00",
-      "url": "https://ikanakama.ink/events/22980",
-      "organizers": [
-        "GESOTEN26spl"
-      ],
-      "tags": [],
-      "added": "2026-12-04"
-    },
-    {
-      "date": "2026-12-20",
-      "time": "22:00",
       "name": "冷笑杯",
       "format": "4vs4",
       "rule": "ガチエリア",
