@@ -1,5 +1,5 @@
 {
-  "week": "2026-11-23〜2027-01-17",
+  "week": "2026-11-23〜2027-01-18",
   "events": [
     {
       "date": "2026-11-23",
@@ -2910,6 +2910,42 @@
         "ブキ制限"
       ],
       "added": "2026-12-20"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "21:00",
+      "name": "星屑ロンリネス杯 #6",
+      "format": "4vs4",
+      "rule": "ガチエリア",
+      "cost": "",
+      "offline": false,
+      "deadline": "2027-01-09 20:50",
+      "url": "https://ikanakama.ink/events/23076",
+      "organizers": [
+        "sdln_cup"
+      ],
+      "tags": [
+        "パワー帯指定"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2027-01-16",
+      "time": "20:30",
+      "name": "第2回　チャージャー禁止杯　無制限部門",
+      "format": "",
+      "rule": "ガチエリア",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2027-01-15 22:00",
+      "url": "https://ikanakama.ink/events/23047",
+      "organizers": [
+        "NO_charger_cup"
+      ],
+      "tags": [
+        "ブキ制限"
+      ],
+      "added": "2026-12-21"
     }
   ]
 }
