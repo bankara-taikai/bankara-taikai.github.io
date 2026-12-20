@@ -2926,6 +2926,24 @@
         "ブキ制限"
       ],
       "added": "2026-12-20"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "15:30",
+      "name": "突発ふわっぷる杯",
+      "format": "2vs2",
+      "rule": "ガチエリア",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2026-12-20 15:29",
+      "url": "https://ikanakama.ink/events/23075",
+      "organizers": [
+        "3lxyq"
+      ],
+      "tags": [
+        "ブキ制限"
+      ],
+      "added": "2026-12-20"
     }
   ]
 }
