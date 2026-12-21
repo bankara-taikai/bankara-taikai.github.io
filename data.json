@@ -2958,6 +2958,22 @@
         "ブキ制限"
       ],
       "added": "2026-12-21"
+    },
+    {
+      "date": "2027-01-16",
+      "time": "22:00",
+      "name": "ITK cup vol.1〜9700〜",
+      "format": "4vs4",
+      "rule": "ガチエリア／ガチヤグラ",
+      "cost": "コスト9700以下",
+      "offline": false,
+      "deadline": "2027-01-16 21:00",
+      "url": "https://x.com/ITK_ric44/status/2134812931640746469",
+      "organizers": [
+        "ITK_ric44"
+      ],
+      "tags": [],
+      "added": "2026-12-21"
     }
   ]
 }
