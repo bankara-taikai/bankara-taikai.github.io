@@ -2992,6 +2992,24 @@
         "ブキ制限"
       ],
       "added": "2026-12-22"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "22:30",
+      "name": "ごにょ杯 コスト制武器ランダム トリオ 8987",
+      "format": "3vs3",
+      "rule": "ガチエリア",
+      "cost": "コスト8987以下",
+      "offline": false,
+      "deadline": "2026-12-22 22:15",
+      "url": "https://ikanakama.ink/events/23084",
+      "organizers": [
+        "Nyonyohaidayo"
+      ],
+      "tags": [
+        "ブキランダム"
+      ],
+      "added": "2026-12-22"
     }
   ]
 }
