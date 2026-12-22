@@ -856,6 +856,9 @@
         }
       }
 
+      // 個別ページ（/t/<id>/）公開済み大会のURL→ID対応。publish_pages.pyが更新する
+      var PAGE_IDS = /*PAGE_IDS_START*/{"https://ikanakama.ink/events/23011": 1, "https://ikanakama.ink/events/22873": 2, "https://www.instagram.com/reel/Dg7dlanxItP/": 3, "https://ikanakama.ink/events/22963": 4, "https://ikanakama.ink/events/22693": 5, "https://ikanakama.ink/events/22783": 6, "https://ikanakama.ink/events/22988": 7, "https://ikanakama.ink/events/22814": 8, "https://ikanakama.ink/events/23062": 9}/*PAGE_IDS_END*/;
+
       // 出典ラベルはイベントのURLのホストから導出する
       function srcLabel(ev) {
         if (!ev.url) return "";
@@ -934,6 +937,15 @@
           dlSpan.className = "dl " + (closed ? "closed" : "open");
           dlSpan.textContent = "締切 " + fmtDL(ev) + (closed ? "（終了）" : "");
           meta.appendChild(dlSpan);
+        }
+        if (PAGE_IDS[ev.url]) {
+          var pageSpan = document.createElement("span");
+          pageSpan.className = "src";
+          var pa = document.createElement("a");
+          pa.href = "/t/" + PAGE_IDS[ev.url] + "/";
+          pa.textContent = "大会ページ";
+          pageSpan.appendChild(pa);
+          meta.appendChild(pageSpan);
         }
         var label = srcLabel(ev);
         if (label) {
