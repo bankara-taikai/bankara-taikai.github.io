@@ -3010,6 +3010,22 @@
         "ブキランダム"
       ],
       "added": "2026-12-22"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "22:00",
+      "name": "ITK cup vol.2〜10500〜",
+      "format": "4vs4",
+      "rule": "ガチエリア／ガチヤグラ",
+      "cost": "コスト10500以下",
+      "offline": false,
+      "deadline": "2027-01-17 21:00",
+      "url": "https://x.com/ITK_ric44/status/2134817318169632844",
+      "organizers": [
+        "ITK_ric44"
+      ],
+      "tags": [],
+      "added": "2026-12-23"
     }
   ]
 }
