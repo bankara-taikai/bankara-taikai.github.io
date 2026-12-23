@@ -3026,6 +3026,60 @@
       ],
       "tags": [],
       "added": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "21:00",
+      "name": "第二回突発うおっぷる！",
+      "format": "2vs2",
+      "rule": "ガチエリア",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2026-12-23 20:55",
+      "url": "https://ikanakama.ink/events/23092",
+      "organizers": [
+        "__uoww7"
+      ],
+      "tags": [
+        "ブキ制限"
+      ],
+      "added": "2026-12-23"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "22:00",
+      "name": "ごにょ杯 バッジ特殊杯 10987",
+      "format": "4vs4",
+      "rule": "ガチエリア",
+      "cost": "コスト10987以下",
+      "offline": false,
+      "deadline": "",
+      "url": "https://ikanakama.ink/events/23093",
+      "organizers": [
+        "Nyonyohaidayo"
+      ],
+      "tags": [
+        "XP帯指定"
+      ],
+      "added": "2026-12-23"
+    },
+    {
+      "date": "2027-01-15",
+      "time": "21:00",
+      "name": "第3回ぴあっぷる杯",
+      "format": "2vs2",
+      "rule": "ガチエリア",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2027-01-15 20:45",
+      "url": "https://ikanakama.ink/events/23032",
+      "organizers": [
+        "pia_aaa0131"
+      ],
+      "tags": [
+        "ブキ制限"
+      ],
+      "added": "2026-12-23"
     }
   ]
 }
