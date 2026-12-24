@@ -3099,6 +3099,24 @@
         "XP帯指定"
       ],
       "added": "2026-12-25"
+    },
+    {
+      "date": "2026-12-24",
+      "time": "22:00",
+      "name": "突発しまっぽー#15",
+      "format": "2vs2",
+      "rule": "ガチエリア",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2026-12-24 22:00",
+      "url": "https://ikanakama.ink/events/23097",
+      "organizers": [
+        "_gami77"
+      ],
+      "tags": [
+        "ブキ制限"
+      ],
+      "added": "2026-12-25"
     }
   ]
 }
