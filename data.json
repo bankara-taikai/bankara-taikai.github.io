@@ -1,5 +1,5 @@
 {
-  "week": "2026-11-23〜2027-01-21",
+  "week": "2026-11-23〜2027-01-22",
   "events": [
     {
       "date": "2026-11-23",
@@ -3080,6 +3080,25 @@
         "ブキ制限"
       ],
       "added": "2026-12-23"
+    },
+    {
+      "date": "2027-01-22",
+      "time": "21:00",
+      "name": "TERRITOLISM【Snowfall】#19",
+      "format": "4vs4",
+      "rule": "ナワバリ",
+      "cost": "",
+      "offline": false,
+      "deadline": "2027-01-22 20:00",
+      "url": "https://ikanakama.ink/events/22991",
+      "organizers": [
+        "territolism_01"
+      ],
+      "tags": [
+        "ナワバリ",
+        "XP帯指定"
+      ],
+      "added": "2026-12-25"
     }
   ]
 }
