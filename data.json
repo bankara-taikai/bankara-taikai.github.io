@@ -2513,6 +2513,24 @@
       "added": "2026-12-04"
     },
     {
+      "date": "2026-12-30",
+      "time": "21:00",
+      "name": "ナワバリフェス2026FINAL",
+      "format": "4vs4",
+      "rule": "ナワバリ",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2026-12-30 20:45",
+      "url": "https://ikanakama.ink/events/23098",
+      "organizers": [
+        "Nawabari_spl"
+      ],
+      "tags": [
+        "ナワバリ"
+      ],
+      "added": "2026-12-25"
+    },
+    {
       "date": "2027-01-01",
       "time": "22:00",
       "name": "新年初めの無印×亜種限定イカップル杯！",
