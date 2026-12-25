@@ -1,5 +1,5 @@
 {
-  "week": "2026-11-23〜2027-01-22",
+  "week": "2026-11-23〜2027-01-23",
   "events": [
     {
       "date": "2026-11-23",
@@ -3007,24 +3007,6 @@
       "added": "2026-12-23"
     },
     {
-      "date": "2026-12-26",
-      "time": "22:00",
-      "name": "ごにょ杯 バッジ特殊杯 10987",
-      "format": "4vs4",
-      "rule": "ガチエリア",
-      "cost": "コスト10987以下",
-      "offline": false,
-      "deadline": "",
-      "url": "https://ikanakama.ink/events/23093",
-      "organizers": [
-        "Nyonyohaidayo"
-      ],
-      "tags": [
-        "XP帯指定"
-      ],
-      "added": "2026-12-23"
-    },
-    {
       "date": "2027-01-15",
       "time": "21:00",
       "name": "第3回ぴあっぷる杯",
@@ -3059,6 +3041,61 @@
         "ブキ制限"
       ],
       "added": "2026-12-25"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "21:00",
+      "name": "奏wins cup",
+      "format": "2vs2",
+      "rule": "",
+      "cost": "",
+      "offline": false,
+      "deadline": "2027-01-23 20:45",
+      "url": "https://ikanakama.ink/events/22925",
+      "organizers": [
+        "sou1111taikai",
+        "2wins_cup"
+      ],
+      "tags": [],
+      "added": "2026-12-26",
+      "recheck": true
+    },
+    {
+      "date": "2027-01-23",
+      "time": "22:00",
+      "name": "#24 れんれん杯 シューター限定！",
+      "format": "4vs4",
+      "rule": "ガチエリア",
+      "cost": "コスト9600以下",
+      "offline": false,
+      "deadline": "2027-01-23 00:00",
+      "url": "https://ikanakama.ink/events/23065",
+      "organizers": [
+        "renrenhai__"
+      ],
+      "tags": [
+        "XP帯指定",
+        "ブキ制限"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "22:00",
+      "name": "星屑ロンリネス杯 #7",
+      "format": "4vs4",
+      "rule": "ガチエリア",
+      "cost": "",
+      "offline": false,
+      "deadline": "2027-01-23 21:50",
+      "url": "https://ikanakama.ink/events/23077",
+      "organizers": [
+        "sdln_cup"
+      ],
+      "tags": [
+        "パワー帯指定"
+      ],
+      "added": "2026-12-26"
     }
   ]
 }
