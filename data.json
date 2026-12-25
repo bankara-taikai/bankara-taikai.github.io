@@ -2251,25 +2251,6 @@
     {
       "date": "2026-12-25",
       "time": "21:00",
-      "name": "TERRITOLISM【Snowfall】#16",
-      "format": "4vs4",
-      "rule": "ナワバリ",
-      "cost": "",
-      "offline": false,
-      "deadline": "2026-12-25 20:00",
-      "url": "https://ikanakama.ink/events/22988",
-      "organizers": [
-        "territolism_01"
-      ],
-      "tags": [
-        "ナワバリ",
-        "XP帯指定"
-      ],
-      "added": "2026-12-05"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "21:00",
       "name": "第2回りちっぷる杯",
       "format": "2vs2",
       "rule": "ガチヤグラ",
@@ -2551,25 +2532,6 @@
     },
     {
       "date": "2027-01-08",
-      "time": "21:00",
-      "name": "TERRITOLISM【Snowfall】#17",
-      "format": "4vs4",
-      "rule": "ナワバリ",
-      "cost": "",
-      "offline": false,
-      "deadline": "2027-01-08 20:00",
-      "url": "https://ikanakama.ink/events/22989",
-      "organizers": [
-        "territolism_01"
-      ],
-      "tags": [
-        "ナワバリ",
-        "XP帯指定"
-      ],
-      "added": "2026-12-11"
-    },
-    {
-      "date": "2027-01-08",
       "time": "21:30",
       "name": "スペシャル優遇ふわっぷる杯",
       "format": "2vs2",
@@ -2745,25 +2707,6 @@
       ],
       "tags": [
         "ブキ制限"
-      ],
-      "added": "2026-12-18"
-    },
-    {
-      "date": "2027-01-15",
-      "time": "21:00",
-      "name": "TERRITOLISM【Snowfall】#18",
-      "format": "4vs4",
-      "rule": "ナワバリ",
-      "cost": "",
-      "offline": false,
-      "deadline": "2027-01-15 20:00",
-      "url": "https://ikanakama.ink/events/22990",
-      "organizers": [
-        "territolism_01"
-      ],
-      "tags": [
-        "ナワバリ",
-        "XP帯指定"
       ],
       "added": "2026-12-18"
     },
@@ -3080,25 +3023,6 @@
         "ブキ制限"
       ],
       "added": "2026-12-23"
-    },
-    {
-      "date": "2027-01-22",
-      "time": "21:00",
-      "name": "TERRITOLISM【Snowfall】#19",
-      "format": "4vs4",
-      "rule": "ナワバリ",
-      "cost": "",
-      "offline": false,
-      "deadline": "2027-01-22 20:00",
-      "url": "https://ikanakama.ink/events/22991",
-      "organizers": [
-        "territolism_01"
-      ],
-      "tags": [
-        "ナワバリ",
-        "XP帯指定"
-      ],
-      "added": "2026-12-25"
     },
     {
       "date": "2026-12-24",
