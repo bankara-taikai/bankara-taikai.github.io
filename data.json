@@ -2439,7 +2439,9 @@
       "offline": false,
       "deadline": "2026-12-27 20:00",
       "url": "https://ikanakama.ink/events/23001",
-      "organizers": [],
+      "organizers": [
+        "to_Organs"
+      ],
       "tags": [],
       "added": "2026-12-11"
     },
@@ -3114,6 +3116,55 @@
       "tags": [
         "パワー帯指定"
       ],
+      "added": "2026-12-26"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "23:30",
+      "name": "ごにょ杯 武器ランダムエリア",
+      "format": "",
+      "rule": "",
+      "cost": "",
+      "offline": false,
+      "deadline": "2026-12-27 23:15",
+      "url": "https://ikanakama.ink/events/23102",
+      "organizers": [
+        "Nyonyohaidayo"
+      ],
+      "tags": [],
+      "added": "2026-12-26",
+      "recheck": true
+    },
+    {
+      "date": "2027-01-15",
+      "time": "21:00",
+      "name": "Organs BEAT #1 SOIREE",
+      "format": "4vs4",
+      "rule": "ナワバリ／ガチエリア／ガチヤグラ／ガチホコ／ガチアサリ",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2027-01-15 20:00",
+      "url": "https://ikanakama.ink/events/23103",
+      "organizers": [
+        "to_Organs"
+      ],
+      "tags": [],
+      "added": "2026-12-26"
+    },
+    {
+      "date": "2027-01-16",
+      "time": "15:00",
+      "name": "Organs BEAT #1 MATINEE",
+      "format": "4vs4",
+      "rule": "ナワバリ／ガチエリア／ガチヤグラ／ガチホコ／ガチアサリ",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2027-01-16 14:00",
+      "url": "https://ikanakama.ink/events/23104",
+      "organizers": [
+        "to_Organs"
+      ],
+      "tags": [],
       "added": "2026-12-26"
     }
   ]
