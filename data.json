@@ -1,5 +1,5 @@
 {
-  "week": "2026-11-23〜2027-01-23",
+  "week": "2026-11-23〜2027-01-24",
   "events": [
     {
       "date": "2026-11-23",
@@ -3166,6 +3166,59 @@
       ],
       "tags": [],
       "added": "2026-12-26"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "21:00",
+      "name": "【8800部門】アサリ戦隊ヨニンジャー！",
+      "format": "4vs4",
+      "rule": "ガチアサリ",
+      "cost": "コスト8800以下",
+      "offline": false,
+      "deadline": "2027-01-23 19:30",
+      "url": "https://ikanakama.ink/events/23086",
+      "organizers": [
+        "akatsuki_plan"
+      ],
+      "tags": [
+        "XP帯指定",
+        "ブキ制限"
+      ],
+      "added": "2026-12-27"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "21:00",
+      "name": "【無制限部門】アサリ戦隊ヨニンジャー！",
+      "format": "4vs4",
+      "rule": "ガチアサリ",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2027-01-23 19:30",
+      "url": "https://ikanakama.ink/events/23087",
+      "organizers": [
+        "akatsuki_plan"
+      ],
+      "tags": [
+        "ブキ制限"
+      ],
+      "added": "2026-12-27"
+    },
+    {
+      "date": "2027-01-24",
+      "time": "21:00",
+      "name": "アーティスト杯",
+      "format": "2vs2",
+      "rule": "ガチエリア",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2027-01-24 19:45",
+      "url": "https://ikanakama.ink/events/22928",
+      "organizers": [
+        "_7mtfy"
+      ],
+      "tags": [],
+      "added": "2026-12-27"
     }
   ]
 }
