@@ -3045,6 +3045,25 @@
     {
       "date": "2027-01-23",
       "time": "21:00",
+      "name": "OTP杯 Stella",
+      "format": "4vs4",
+      "rule": "ガチエリア",
+      "cost": "補正XP平均2700.0未満",
+      "offline": false,
+      "deadline": "2027-01-17 23:59",
+      "url": "https://x.com/3ycLr/status/2134258465417933148",
+      "organizers": [
+        "3ycLr"
+      ],
+      "tags": [
+        "XP帯指定",
+        "ブキ制限"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "21:00",
       "name": "奏wins cup",
       "format": "2vs2",
       "rule": "",
