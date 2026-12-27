@@ -2431,22 +2431,6 @@
     },
     {
       "date": "2026-12-27",
-      "time": "21:00",
-      "name": "Organs【BEAT #0】",
-      "format": "4vs4",
-      "rule": "ナワバリ／ガチエリア／ガチヤグラ／ガチホコ／ガチアサリ",
-      "cost": "無制限",
-      "offline": false,
-      "deadline": "2026-12-27 20:00",
-      "url": "https://ikanakama.ink/events/23001",
-      "organizers": [
-        "to_Organs"
-      ],
-      "tags": [],
-      "added": "2026-12-11"
-    },
-    {
-      "date": "2026-12-27",
       "time": "22:00",
       "name": "クレイジーカップル杯",
       "format": "2vs2",
