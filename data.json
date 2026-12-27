@@ -3191,18 +3191,19 @@
       "date": "2026-12-28",
       "time": "23:15",
       "name": "ごにょ杯 武器ランダム エリア",
-      "format": "",
-      "rule": "",
-      "cost": "",
+      "format": "4vs4",
+      "rule": "ガチエリア",
+      "cost": "無制限",
       "offline": false,
       "deadline": "2026-12-28 23:00",
       "url": "https://ikanakama.ink/events/23111",
       "organizers": [
         "Nyonyohaidayo"
       ],
-      "tags": [],
-      "added": "2026-12-28",
-      "recheck": true
+      "tags": [
+        "ブキランダム"
+      ],
+      "added": "2026-12-28"
     }
   ]
 }
