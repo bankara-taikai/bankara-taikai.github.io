@@ -3240,6 +3240,61 @@
         "XP帯指定"
       ],
       "added": "2026-12-30"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "22:00",
+      "name": "突発がきっぷる",
+      "format": "2vs2",
+      "rule": "ガチエリア",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2026-12-30 21:45",
+      "url": "https://ikanakama.ink/events/23121",
+      "organizers": [
+        "una_L0nggg",
+        "shiata0217"
+      ],
+      "tags": [
+        "ブキ制限"
+      ],
+      "added": "2026-12-30"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "22:30",
+      "name": "ごにょ杯  コスト制  エリア  11000",
+      "format": "4vs4",
+      "rule": "ガチエリア",
+      "cost": "コスト11000以下",
+      "offline": false,
+      "deadline": "2026-12-30 22:15",
+      "url": "https://ikanakama.ink/events/23120",
+      "organizers": [
+        "Nyonyohaidayo"
+      ],
+      "tags": [
+        "XP帯指定"
+      ],
+      "added": "2026-12-30"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "22:00",
+      "name": "てり杯 ナワバリ#1",
+      "format": "4vs4",
+      "rule": "ナワバリ",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2027-01-17 21:00",
+      "url": "https://ikanakama.ink/events/23118",
+      "organizers": [
+        "teri_tama3"
+      ],
+      "tags": [
+        "ナワバリ"
+      ],
+      "added": "2026-12-30"
     }
   ]
 }
