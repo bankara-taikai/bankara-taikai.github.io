@@ -1,5 +1,5 @@
 {
-  "week": "2026-11-23〜2027-01-28",
+  "week": "2026-11-23〜2027-01-29",
   "events": [
     {
       "date": "2026-11-23",
@@ -3347,6 +3347,53 @@
         "ブキ制限"
       ],
       "added": "2026-12-31"
+    },
+    {
+      "date": "2027-01-14",
+      "time": "21:00",
+      "name": "第54回 カク杯 ガチエリア",
+      "format": "4vs4",
+      "rule": "ガチエリア",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2027-01-14 20:45",
+      "url": "https://ikanakama.ink/events/23125",
+      "organizers": [
+        "Kakuhai38"
+      ],
+      "tags": [],
+      "added": "2027-01-01"
+    },
+    {
+      "date": "2027-01-29",
+      "time": "21:00",
+      "name": "Organs BEAT #2 SOIREE",
+      "format": "4vs4",
+      "rule": "ナワバリ／ガチエリア／ガチヤグラ／ガチホコ／ガチアサリ",
+      "cost": "無制限",
+      "offline": false,
+      "deadline": "2027-01-29 20:00",
+      "url": "https://ikanakama.ink/events/23105",
+      "organizers": [
+        "to_Organs"
+      ],
+      "tags": [],
+      "added": "2027-01-01"
+    },
+    {
+      "date": "2027-01-29",
+      "time": "21:00",
+      "name": "もちっぷる杯",
+      "format": "4vs4",
+      "rule": "ガチエリア",
+      "cost": "コスト10500以下",
+      "offline": false,
+      "deadline": "2027-01-29 20:30",
+      "url": "https://ikanakama.ink/events/23112",
+      "tags": [
+        "XP帯指定"
+      ],
+      "added": "2027-01-01"
     }
   ]
 }
