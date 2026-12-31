@@ -3313,6 +3313,22 @@
         "XP帯指定"
       ],
       "added": "2026-12-31"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "21:00",
+      "name": "第1回 タコップル大会 〜コスト無制限編〜",
+      "format": "2vs2",
+      "rule": "ガチエリア",
+      "cost": "",
+      "offline": false,
+      "deadline": "2026-12-31 20:45",
+      "url": "https://ikanakama.ink/events/23124",
+      "organizers": [
+        "Sky_sora_leader"
+      ],
+      "tags": [],
+      "added": "2026-12-31"
     }
   ]
 }
