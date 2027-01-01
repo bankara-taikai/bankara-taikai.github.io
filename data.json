@@ -3480,6 +3480,22 @@
     "XP帯指定"
    ],
    "added": "2027-01-02"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "21:00",
+   "name": "えっぐぷらんと杯6.5",
+   "format": "4vs4",
+   "rule": "ガチエリア",
+   "cost": "コスト12000以下",
+   "offline": false,
+   "deadline": "",
+   "url": "https://x.com/eggplantchannel/status/2138994357328044110",
+   "organizers": [
+    "eggplantchannel"
+   ],
+   "tags": [],
+   "added": "2027-01-02"
   }
  ]
 }
